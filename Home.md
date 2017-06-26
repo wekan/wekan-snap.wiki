@@ -6,6 +6,11 @@ Install:
 sudo snap install wekan
 ```
 
+Help:
+```
+wekan.help
+```
+
 Start:
 
 ```
@@ -18,5 +23,3 @@ snap disable wekan
 ```
 
 Wekan then is at http://localhost:8080
-
-[Wekan snap help source code](https://github.com/wekan/wekan-snap/blob/master/snap-src/wekan-help)
