@@ -3,7 +3,7 @@ Welcome to the wekan-snap wiki!
 wekan-snap-start.sh
 
 ```
-sudo snap enable wekan-ondra
+sudo snap enable wekan
 sudo snap connect wekan:network
 sudo snap connect wekan:network-bind
 ```
