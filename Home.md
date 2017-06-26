@@ -1,18 +1,22 @@
 Welcome to the wekan-snap wiki!
 
-wekan-snap-start.sh
+Install:
+
+```
+sudo snap install wekan
+```
+
+Start:
 
 ```
 sudo snap enable wekan
-sudo snap connect wekan:network
-sudo snap connect wekan:network-bind
 ```
 
-wekan-snap-stop.sh
+Stop:
 ```
-snap disconnect wekan:network-bind
-snap disconnect wekan:network
 snap disable wekan
 ```
+
+Wekan then is at http://localhost:8080
 
 [Wekan snap help source code](https://github.com/wekan/wekan-snap/blob/master/snap-src/wekan-help)
