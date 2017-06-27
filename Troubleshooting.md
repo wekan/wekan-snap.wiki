@@ -1,6 +1,10 @@
 [Info source](https://github.com/wekan/wekan-snap/issues/4#issuecomment-311355296)
 
-1) All you need to do is $ snap install wekan
+1) All you need to do is
+
+```
+snap install wekan
+```
 
 2) Enable/disbale is not needed, it is there for cases when for example you want to stop wekan, but do not want to uninstall it (uninstall will delete also all user data)
 
