@@ -8,6 +8,8 @@ https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap
 
 ## Launchpad project
 
+[Info source](https://github.com/wekan/wekan-snap/pull/3#issuecomment-310764751)
+
 kubiko created launchpad wekan project and wekan team where xet7 is admin in and contributor. xet7 can feel free to add other people on the list.
 
 Wekan project has wekan-snap repo mirrored from github one:
