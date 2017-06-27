@@ -1,4 +1,4 @@
-[Source](https://github.com/wekan/wekan-snap/issues/4#issuecomment-311355296)
+[Info source](https://github.com/wekan/wekan-snap/issues/4#issuecomment-311355296)
 
 1) All you need to do is $ snap install wekan
 
