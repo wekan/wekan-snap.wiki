@@ -6,7 +6,7 @@ To make build quicker, it's possible to trigger git import process manually in l
 
 https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap
 
-## Launcpad project
+## Launchpad project
 
 kubiko created launchpad wekan project and wekan team where xet7 is admin in and contributor. xet7 can feel free to add other people on the list.
 
@@ -33,3 +33,29 @@ For the future once xet7 makes change in wekan-snap build and upload should happ
 Next thing for kubiko would be to move people from wekan-ondra to wekan, not quite sure how to announce this though….. From stats kubiko did see there are ~320 downloads/installs of version 0.23.
 
 kubiko also created pull request to wekan repo, which enabled continuous integration from master, typically this would be pushing builds to edge channel, from where xet7 can do testing, or more adventures users can use edge channel to track Wekan master branch….
+
+## Snapcraft build support from source
+
+[Info source](https://github.com/wekan/wekan/pull/1091)
+
+Adding snapcraft build support. This can be used together with launchpad build system for continuous integration.
+
+Intention is to push snaps build from devel branch to edge channel, which can be installed by calling:
+
+```
+$ snap install -edge wekan
+```
+
+device will keep automatically updating to revisions as they are released to edge channel
+
+@xet7 Snap build job is now created, you can see it here:
+
+https://code.launchpad.net/~ondrak/+snap/wekan-devel
+
+It's building from devel branch, fee free to change that if you prefer it to build from different branch.
+Same as for release apply here, auto builds on change, only resulting snap is pushed to edge channel instead.
+Also check please version name if you want it to be something different than:
+
+```
+0.26-SNAPSHOT
+```
