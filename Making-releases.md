@@ -30,6 +30,6 @@ kubiko got email from launchpad account and added xet7 as collaborator list, so 
 
 For the future once xet7 makes change in wekan-snap build and upload should happen automatically, no need for additional interaction.
 
-Next thing for kubiko would be to move people from wekan-ondra to wekan, not quite sure how to announce this though….. From stats I can see there are ~320 downloads/installs of version 0.23.
+Next thing for kubiko would be to move people from wekan-ondra to wekan, not quite sure how to announce this though….. From stats kubiko did see there are ~320 downloads/installs of version 0.23.
 
 kubiko also created pull request to wekan repo, which enabled continuous integration from master, typically this would be pushing builds to edge channel, from where xet7 can do testing, or more adventures users can use edge channel to track Wekan master branch….
