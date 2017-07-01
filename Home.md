@@ -2,53 +2,99 @@ Welcome to the wekan-snap wiki!
 
 https://uappexplorer.com/snap/ubuntu/wekan
 
-Install:
+## Install
 
 ```
 sudo snap install wekan
 ```
 
-Help:
+## Help
 ```
 wekan.help
 ```
 
 It produces this help text:
 
+
+## Wekan: The open-source Trello-like kanban.
+
+Make sure you have connected all interfaces, check more by calling
+
 ```
-Wekan: The open-source Trello-like kanban.
+$ snap interfaces
+```
 
-Make sure you have connected all interfaces, check more by calling $ snap interfaces
+Wekan has two services, to check status/restart/stop use systemd commands:
+
+You can use these service commands:
+- status
+- start
+- stop
+- restart
+
+MongoDB service:
+
+```
+$ sudo systemctl status snap.wekan.mongodb
+```
+
+Wekan service:
+
+```
+$ sudo systemctl status/start/stop/restart snap.wekan.wekan
+```
+
+## Backup
+
+```
+$ wekan.database-backup BACKUPFILENAME
+```
+
+Backup file is optional parameter, if not passed backup is created in directory:
+
+```
+/var/snap/wekan/common/db-backups
+```
+
+To list existing backups in default directory:
+
+```
+$ wekan.database-list-backups
+```
+
+## Restore backup
+
+```
+$ wekan.database-restore <path to backup>
+```
+
+## Share MongoDB to other snaps
+
+- connect mongodb-slot with plug from corresponding snap(s)
+- configure corresponding service to use mongodb unix socket in shared directory, socket file name is: mongodb-.sock
+
+## Sharing MongoDB from other snap to wekan
+- connect mongodb-plug with slot from snap providing mongodb
+- disable mongodb in wekan by calling:
+
+```
+$ snap set wekan set disable-mongodb='true'
+```
+
+- set mongodb-bind-unix-socket to point to serving mongodb. Use relative path inside shared directory, e.g run/mongodb-27017.sock
 
 
-wekan has two services, to check status/restart/stop use systemd commands
-mongodb service:
-	$ sudo systemctl status/start/stop/restart snap.wekan.mongodb
-wekan service
-	$ sudo systemctl status/start/stop/restart snap.wekan.wekan
+## Wekan supports settings keys
 
-
-To make backup of wekan's database use: $ wekan.database-backup [backup file]
-	 backup file is optional parameter, if not passed backup is created in directory:
-		/var/snap/wekan/common/db-backups
-To list existing backups in default directory: $ wekan.database-list-backups
-To restore wekan's database use: wekan.database-restore <path to backup>
-
-
-wekan can be configured to share mongodb with other services using content interface
-	-sharing mongodb from wekan to other snap(s):
-		-connect mongodb-slot with plug from corresponding snap(s)
-		-configure corresponding service to use mongodb unix socket in shared directory, socket file name is: mongodb-.sock
-	-sharing mongodb from other snap to wekan:
-		-connect mongodb-plug with slot from snap providing mongodb
-		-disable mongodb in wekan by calling: $ snap set wekan set disable-mongodb='true'
-		-set mongodb-bind-unix-socket to point to serving mongodb. Use relative path inside shared directory, e.g run/mongodb-27017.sock
-
-
-wekan supports settings keys
 values can be changed by calling
+
+```
 $ snap set wekan <key name>='<key value>'
+
+```
 list of supported keys:
+
+```
 	mongodb-bind-unix-socket:   mongodb binding unix socket:
 			 Default behaviour will preffer binding over unix socket, to disable unix socket binding set value to 'nill' string
 			 To bind to instance of mongo provided through contect interface set to relative path to the socket inside shared directory
@@ -71,8 +117,16 @@ list of supported keys:
 
 For changes to take effect restart wekan service,
 if mongodb key was change also restart mongodb service, before restarting wekan
-to restart mongodb: $ sudo systemctl restart snap.wekan.mongodb
-to restart wekan:   $ sudo systemctl restart snap.wekan.wekan
+to restart mongodb:
+
+```
+$ sudo systemctl restart snap.wekan.mongodb
+```
+
+To restart wekan: 
+
+```
+$ sudo systemctl restart snap.wekan.wekan
 ```
 
 ## Additional help
