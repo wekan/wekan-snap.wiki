@@ -4,15 +4,6 @@
 sudo snap install wekan
 ```
 
-## Help
-```
-wekan.help
-```
-
-It produces this help text:
-
-## Wekan: The open-source Trello-like kanban.
-
 Make sure you have connected all interfaces, check more by calling
 
 ```
@@ -52,9 +43,9 @@ $ sudo systemctl restart snap.wekan.wekan
 If it's not working, probably you'll use the mongodb port for another app, then, change it too:
 
 ```
-sudo snap set wekan mongodb-port=27019
-sudo snap disable wekan
-sudo snap enable wekan
+$ sudo snap set wekan mongodb-port=27019
+$ sudo snap disable wekan
+$ sudo snap enable wekan
 ```
 
 Wekan then is at http://localhost:8080
