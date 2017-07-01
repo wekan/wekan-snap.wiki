@@ -41,7 +41,7 @@ $ sudo systemctl status snap.wekan.mongodb
 Wekan service:
 
 ```
-$ sudo systemctl status/start/stop/restart snap.wekan.wekan
+$ sudo systemctl status snap.wekan.wekan
 ```
 
 ## Backup
