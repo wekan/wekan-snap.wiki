@@ -30,17 +30,31 @@ Wekan service:
 $ sudo systemctl status snap.wekan.wekan
 ```
 
-## Additional help
+## URL settings
 
-If you install the snap version of Wekan, probably you'll need to setup it for your IP and port. Just follow these steps:
+Full URL to your Wekan, for example:
+- http://localhost - only Wekan running with it's Node.js
+- https://example.com/wekan - for example when [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config) or [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config) is in front, full url to real web address url of Nginx or Caddy 
 
 ```
 $ sudo snap set wekan root-url="http://<your_ip>:<your_port>"
+```
+
+## Port settings
+
+Localhost port where Wekan is running. This does not need to be exposed to Internet when running behind Nginx or Caddy.
+
+```
 $ sudo snap set wekan port="<your_port>"
+```
+## Restart Wekan after changes
+
 $ sudo systemctl restart snap.wekan.wekan
 ```
 
-If it's not working, probably you'll use the mongodb port for another app, then, change it too:
+## If it's not working
+
+Probably you'll use the mongodb port for another app, then, change it too:
 
 ```
 $ sudo snap set wekan mongodb-port=27019
@@ -48,4 +62,4 @@ $ sudo snap disable wekan
 $ sudo snap enable wekan
 ```
 
-Wekan then is at http://localhost:8080
+When running without any additional settings, Wekan is at http://localhost:8080
