@@ -44,30 +44,6 @@ Wekan service:
 $ sudo systemctl status snap.wekan.wekan
 ```
 
-## Backup
-
-```
-$ wekan.database-backup BACKUPFILENAME
-```
-
-Backup file is optional parameter, if not passed backup is created in directory:
-
-```
-/var/snap/wekan/common/db-backups
-```
-
-To list existing backups in default directory:
-
-```
-$ wekan.database-list-backups
-```
-
-## Restore backup
-
-```
-$ wekan.database-restore <path to backup>
-```
-
 ## Share MongoDB to other snaps
 
 - connect mongodb-slot with plug from corresponding snap(s)
