@@ -60,8 +60,10 @@ Localhost port where Wekan is running. This does not need to be exposed to Inter
 ```
 $ sudo snap set wekan port="<your_port>"
 ```
+
 ## Restart Wekan after changes
 
+```
 $ sudo systemctl restart snap.wekan.wekan
 ```
 
