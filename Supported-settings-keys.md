@@ -1,12 +1,12 @@
-## Wekan supports settings keys
-
-values can be changed by calling
+Wekan supports settings key values:
 
 ```
 $ snap set wekan <key name>='<key value>'
 
 ```
-list of supported keys:
+
+
+## List of supported keys
 
 ```
 mongodb-bind-unix-socket:   mongodb binding unix socket:
@@ -36,15 +36,15 @@ root-url:	wekan's root url, eg http://127.0.0.1, https://example.com,
 		No value set, using default value: 'false'
 ```
 
-For changes to take effect restart wekan service,
-if mongodb key was change also restart mongodb service, before restarting wekan
-to restart mongodb:
+For changes to take effect restart Wekan service.
+
+If MongoDB key was changed, also restart MongoDB service before restarting wekan:
 
 ```
 $ sudo systemctl restart snap.wekan.mongodb
 ```
 
-To restart wekan: 
+To restart Wekan: 
 
 ```
 $ sudo systemctl restart snap.wekan.wekan
