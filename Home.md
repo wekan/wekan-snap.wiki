@@ -143,7 +143,7 @@ If you install the snap version of Wekan, probably you'll need to setup it for y
 ```
 $ sudo snap set wekan root-url="http://<your_ip>:<your_port>"
 $ sudo snap set wekan port="<your_port>"
-$ sudo systemctl restart snap.wekan-ondra.wekan
+$ sudo systemctl restart snap.wekan.wekan
 ```
 
 If it's not working, probably you'll use the mongodb port for another app, then, change it too:
