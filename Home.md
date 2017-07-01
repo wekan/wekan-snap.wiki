@@ -120,6 +120,7 @@ root-url:	wekan's root url, eg http://127.0.0.1, https://example.com,
 	disable-mongodb:   Disable mongodb service: use only if binding to
 		database outside of the snap. Valid values: [true,false]
 		No value set, using default value: 'false'
+```
 
 For changes to take effect restart wekan service,
 if mongodb key was change also restart mongodb service, before restarting wekan
