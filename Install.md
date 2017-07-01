@@ -33,11 +33,24 @@ $ sudo systemctl status snap.wekan.wekan
 ## URL settings
 
 Full URL to your Wekan, for example:
-- http://localhost - only Wekan running with it's Node.js
-- https://example.com/wekan - for example when [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config) or [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config) is in front, full url to real web address url of Nginx or Caddy 
+
+### Run Wekan locally on selected port
+```
+$ sudo snap set wekan root-url="http://localhost:5000"
+```
+
+### Nginx or Caddy webserver in front of Wekan
+
+[Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config) or [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config) is in front, full URL to real web address URL of Nginx or Caddy.
 
 ```
-$ sudo snap set wekan root-url="http://<your_ip>:<your_port>"
+$ sudo snap set wekan root-url="https://example.com"
+```
+
+or
+
+```
+$ sudo snap set wekan root-url="https://example.com/wekan"
 ```
 
 ## Port settings
