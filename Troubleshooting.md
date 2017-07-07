@@ -19,6 +19,12 @@ $ sudo systemctl status snap.wekan.*
 there should be two services, mongodb and wekan running, of either of them is showing error, that would be place to look first. To get detailed look, use
 
 ```
+$ sudo journalctl -u snap.wekan.*
+```
+
+or detailed look of one of services:
+
+```
 $ sudo journalctl -u snap.wekan.wekan.service
 ```
 
