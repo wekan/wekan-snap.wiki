@@ -86,4 +86,6 @@ $ sudo snap enable wekan
 
 When running without any additional settings, Wekan is at http://localhost:8080
 
+## Troubleshooting Email
+
 [Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
