@@ -1,3 +1,7 @@
+[Ubuntu snap bug reports and feature requests](https://github.com/wekan/wekan-snap/issues)
+
+# Install
+
 ```
 $ sudo snap install wekan
 ```
