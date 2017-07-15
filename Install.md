@@ -4,6 +4,8 @@
 sudo snap install wekan
 ```
 
+IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW.
+
 Make sure you have connected all interfaces, check more by calling
 
 ```
@@ -34,7 +36,14 @@ $ sudo systemctl status snap.wekan.wekan
 
 Full URL to your Wekan, for example:
 
-### Run Wekan locally on selected port
+### Run Wekan on local network on selected port on computer IP address
+
+```
+$ sudo snap set wekan root-url="http://192.168.10.100:5000"
+```
+
+### Run Wekan only locally on selected port
+
 ```
 $ sudo snap set wekan root-url="http://localhost:5000"
 ```
