@@ -61,3 +61,5 @@ Databases and other settings live under:
 /var/snap/wekan/common/
 /snap/wekan/current is read only mount of squashfs wekan's image.
 ```
+
+[Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
