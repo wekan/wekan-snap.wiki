@@ -1,4 +1,4 @@
-Welcome to the wekan-snap wiki!
+Welcome to the wekan-snap documentation wiki!
 
 ## Wekan snap at web
 
@@ -8,4 +8,9 @@ https://uappexplorer.com/snap/ubuntu/wekan
 ```
 $ wekan.help
 ```
-All of commandline help is also in this wiki, categorized to their own wiki pages.
+
+**All of commandline help is also in this wiki, categorized to their own wiki pages.**
+
+## Wekan Documentation
+
+[Wekan documentation](https://github.com/wekan/wekan/wiki)
