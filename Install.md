@@ -1,5 +1,3 @@
-## Install
-
 ```
 sudo snap install wekan
 ```
