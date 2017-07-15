@@ -1,5 +1,5 @@
 ```
-sudo snap install wekan
+$ sudo snap install wekan
 ```
 
 IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORK CORRECTLY.
