@@ -2,7 +2,7 @@
 $ sudo snap install wekan
 ```
 
-IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORK CORRECTLY.
+IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORKS CORRECTLY.
 
 Make sure you have connected all interfaces, check more by calling
 
