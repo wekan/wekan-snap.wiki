@@ -11,6 +11,4 @@ $ wekan.help
 
 **All of commandline help is also in this wiki, categorized to their own wiki pages.**
 
-## Wekan Documentation
-
-[Wekan documentation](https://github.com/wekan/wekan/wiki)
+See also [Wekan documentation](https://github.com/wekan/wekan/wiki)
