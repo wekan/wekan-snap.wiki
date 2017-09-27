@@ -15,7 +15,7 @@ As normal user:
 $ wekan.database-backup
 ```
 
-Backup is created in directory
+Backup is created in directory:
 
 ```
 /var/snap/wekan/common/db-backups
