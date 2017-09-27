@@ -15,11 +15,13 @@ As normal user:
 $ wekan.database-backup
 ```
 
-There is optional Backup file is optional parameter `$ wekan.database-backup BACKUPFILENAME`, if not passed backup is created in directory:
+Backup is created in directory
 
 ```
 /var/snap/wekan/common/db-backups
 ```
+
+There is optional Backup file is optional parameter `$ wekan.database-backup BACKUPFILENAME`, but probably it does not work.
 
 ## List backups
 
