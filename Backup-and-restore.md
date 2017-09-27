@@ -1,3 +1,5 @@
+Also see [Docker Backup and Restore](https://github.com/wekan/wekan/wiki/Export-Docker-Mongo-Data)
+
 ## Setup backup directory
 
 Create backup directory and set permissions
