@@ -1,24 +1,28 @@
 ## Setup backup directory
 
+Add your normal username to group root
+
 ```
-$ sudo su
-$ cd /var/snap/wekan/common
-$ mkdir db-backups
-$ cd db-backups
-$ chmod 777 .
-$ exit
+$ sudo usermod -aG root YOUR-USERNAME
 ```
+
+Create backup directory
+
+```
+$ sudo mkdir /var/snap/wekan/common/db-backups
+```
+
+Then logout and login, or reboot.
 
 ## Backup
 
 As normal user:
 
 ```
-$ cd /var/snap/wekan/common/db-backups
-$ wekan.database-backup BACKUPFILENAME
+$ wekan.database-backup
 ```
 
-Backup file is optional parameter, if not passed backup is created in directory:
+There is optional Backup file is optional parameter `$ wekan.database-backup BACKUPFILENAME`, if not passed backup is created in directory:
 
 ```
 /var/snap/wekan/common/db-backups
@@ -27,7 +31,6 @@ Backup file is optional parameter, if not passed backup is created in directory:
 To list existing backups in default directory, as normal user:
 
 ```
-$ cd /var/snap/wekan/common/db-backups
 $ wekan.database-list-backups
 ```
 
@@ -36,6 +39,5 @@ $ wekan.database-list-backups
 As normal user:
 
 ```
-$ cd /var/snap/wekan/common/db-backups
 $ wekan.database-restore BACKUPFILENAME
 ```
