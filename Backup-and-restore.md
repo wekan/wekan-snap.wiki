@@ -1,15 +1,10 @@
 ## Setup backup directory
 
-Add your normal username to group root
-
-```
-$ sudo usermod -aG root YOUR-USERNAME
-```
-
-Create backup directory
+Create backup directory and set permissions
 
 ```
 $ sudo mkdir /var/snap/wekan/common/db-backups
+$ sudo chmod 777 /var/snap/wekan/common/db-backups
 ```
 
 Then logout and login, or reboot.
