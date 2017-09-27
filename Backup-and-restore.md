@@ -7,8 +7,6 @@ $ sudo mkdir /var/snap/wekan/common/db-backups
 $ sudo chmod 777 /var/snap/wekan/common/db-backups
 ```
 
-Then logout and login, or reboot.
-
 ## Backup
 
 As normal user:
@@ -23,6 +21,10 @@ There is optional Backup file is optional parameter `$ wekan.database-backup BAC
 /var/snap/wekan/common/db-backups
 ```
 
+## List backups
+
+You need to first create one backup, otherwise this command shows error.
+
 To list existing backups in default directory, as normal user:
 
 ```
@@ -34,5 +36,5 @@ $ wekan.database-list-backups
 As normal user:
 
 ```
-$ wekan.database-restore BACKUPFILENAME
+$ wekan.database-restore FULL-PATH-TO-BACKUP-FILENAME
 ```
