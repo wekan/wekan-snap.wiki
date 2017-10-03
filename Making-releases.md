@@ -6,7 +6,7 @@ To make build quicker, it's possible to trigger git import process manually in l
 
 https://code.launchpad.net/~wekan-team/wekan/+git/wekan
 
-(Not https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap that is not in use anymore. Above one is for current automatic builds.)
+(Old one, not in use: https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap )
 
 ## Launchpad project
 
