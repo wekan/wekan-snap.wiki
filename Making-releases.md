@@ -22,7 +22,9 @@ Sync happens every ~5 hours
 
 There is snap package enabled for this repo which has automatic build upon change in repo enabled, you can see there also build queue:
 
-https://code.launchpad.net/~wekan-team/+snap/wekan-release
+https://code.launchpad.net/~ondrak/+snap/wekan-devel
+
+(Old one, not in use: https://code.launchpad.net/~wekan-team/+snap/wekan-release )
 
 It has also auto push to store enabled, so once built snap is uploaded to candidate channel.
 
