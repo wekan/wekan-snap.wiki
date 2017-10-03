@@ -4,7 +4,9 @@
 
 To make build quicker, it's possible to trigger git import process manually in launchpad, so you don't need to wait for next sync.
 
-https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap
+https://code.launchpad.net/~wekan-team/wekan/+git/wekan
+
+(Not https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap that is not in use anymore. Above one is for current automatic builds.)
 
 ## Launchpad project
 
