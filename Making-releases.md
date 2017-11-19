@@ -6,7 +6,7 @@ To make build quicker, it's possible to trigger git import process manually in l
 
 https://code.launchpad.net/~wekan-team/wekan/+git/wekan
 
-(Old one, not in use: https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap )
+
 
 ## Launchpad project
 
@@ -22,9 +22,7 @@ Sync happens every ~5 hours
 
 There is snap package enabled for this repo which has automatic build upon change in repo enabled, you can see there also build queue:
 
-https://code.launchpad.net/~ondrak/+snap/wekan-devel
-
-(Old one, not in use: https://code.launchpad.net/~wekan-team/+snap/wekan-release )
+https://code.launchpad.net/~wekan-team/+snap/wekan-devel
 
 It has also auto push to store enabled, so once built snap is uploaded to candidate channel.
 
@@ -56,7 +54,7 @@ device will keep automatically updating to revisions as they are released to edg
 
 @xet7 Snap build job is now created, you can see it here:
 
-https://code.launchpad.net/~ondrak/+snap/wekan-devel
+https://code.launchpad.net/~wekan-team/+snap/wekan-devel
 
 It's building from devel branch, fee free to change that if you prefer it to build from different branch.
 Same as for release apply here, auto builds on change, only resulting snap is pushed to edge channel instead.
@@ -65,3 +63,11 @@ Also check please version name if you want it to be something different than:
 ```
 0.26-SNAPSHOT
 ```
+
+## Old links, not in use
+
+( Old trigger git import https://code.launchpad.net/~wekan-team/wekan/+git/wekan-snap )
+
+( Old build queue, not in use: https://code.launchpad.net/~wekan-team/+snap/wekan-release )
+
+( Old build queue, not in use: https://code.launchpad.net/~ondrak/+snap/wekan-devel )
