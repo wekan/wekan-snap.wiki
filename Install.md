@@ -36,6 +36,8 @@ $ sudo systemctl status snap.wekan.wekan
 
 ## URL settings
 
+[Nginx and Snap settings for https://example.com/wekan sub-url](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config)
+
 Full URL to your Wekan, for example:
 
 ### Run Wekan on local network on selected port on computer IP address
