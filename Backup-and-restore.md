@@ -11,10 +11,16 @@ $ sudo chmod 777 /var/snap/wekan/common/db-backups
 
 ## Backup
 
-As normal user:
+As normal user as archive:
 
 ```
 $ wekan.database-backup
+```
+
+If you have mongodb-client installed, you can also backup in MongoDB format:
+
+```
+mongodump --port 27019
 ```
 
 Backup is created in directory:
