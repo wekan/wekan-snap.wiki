@@ -1,5 +1,24 @@
 Also see [Docker Backup and Restore](https://github.com/wekan/wekan/wiki/Export-Docker-Mongo-Data)
 
+# MongoDB client based backup
+
+## Install MongoDB shell 3.2.x
+
+[MongoDB 3.2.x shell for Ubuntu](https://docs.mongodb.com/v3.2/tutorial/install-mongodb-on-ubuntu/)
+
+## Backup to directory called dump
+
+```
+mongodump --port 27019
+```
+## Restore
+
+```
+mongorestore --drop --port 27019
+```
+
+# Snap based backup (less reliable, can disappear with snap remove wekan)
+
 ## Setup backup directory
 
 Create backup directory and set permissions
@@ -15,12 +34,6 @@ As normal user as archive:
 
 ```
 $ wekan.database-backup
-```
-
-If you have mongodb-client installed, you can also backup in MongoDB format:
-
-```
-mongodump --port 27019
 ```
 
 Backup is created in directory:
