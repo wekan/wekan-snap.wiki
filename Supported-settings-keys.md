@@ -12,9 +12,9 @@ $ snap set wekan <key name>='<key value>'
 mongodb-bind-unix-socket:   mongodb binding unix socket:
 		 Default behaviour will preffer binding over unix socket, to
 		 disable unix socket binding set value to 'nill' string
-		 To bind to instance of mongo provided through content
-		 interface set to relative path to the socket inside
-		 shared directory.
+		 To bind to instance of mongodb provided through content
+		 interface, set value to relative path to the socket inside
+		 'shared' directory.
 		 Default value: set to use unix socket binding
 mongodb-bind-ip: mongodb binding ip address: eg 127.0.0.1 for localhost
 	 	 If not defined default unix socket binding is used instead
