@@ -8,6 +8,9 @@ $ sudo snap install wekan
 
 IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORKS CORRECTLY. More info at [Supported settings keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys).
 
+**IMPORTANT: Wekan Snap is bleeding edge, so any commits made to the wekan repository are pushed to the snap directly. Decide for yourself if you want to run wekan snap in production**  
+
+
 Make sure you have connected all interfaces, check more by calling
 
 ```
@@ -91,6 +94,14 @@ $ sudo snap enable wekan
 ```
 
 When running without any additional settings, Wekan is at http://localhost:8080
+
+## Setting Snap Core Update Schedule
+
+You will probably want to restrict the snap updates to specific time-windows. You can do this by calling: 
+
+```
+$ sudo snap set core refresh.schedule=02:00-04:00
+```
 
 ## Troubleshooting Email
 
