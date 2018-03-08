@@ -6,15 +6,23 @@ Also see [Docker Backup and Restore](https://github.com/wekan/wekan/wiki/Export-
 
 [MongoDB 3.2.x shell for Ubuntu](https://docs.mongodb.com/v3.2/tutorial/install-mongodb-on-ubuntu/)
 
-## Backup to directory called dump
+## Stop Wekan and Backup to directory called dump
 
 ```
+sudo snap stop wekan.wekan
+
 mongodump --port 27019
+
+sudo snap start wekan.wekan
 ```
-## Restore
+## Stop Wekan and Restore
 
 ```
+sudo snap stop wekan.wekan
+
 mongorestore --drop --port 27019
+
+sudo snap start wekan.wekan
 ```
 
 # Snap based backup (less reliable, can disappear with snap remove wekan)
