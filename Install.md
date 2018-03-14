@@ -36,7 +36,7 @@ c) Other distros
 
 See [Snapcraft website](https://snapcraft.io).
 
-### 3) Install Wekan
+### 3) Install Wekan. Set URL like (subdomain.)example.com(/suburl)
 ```
 snap install wekan
 
@@ -60,7 +60,7 @@ snap set core refresh.schedule=02:00-04:00
 nano /var/snap/wekan/common/Caddyfile
 ```
 
-### 7) Replace first top line of text with this, without any beginning of http/https
+### 7) Replace first top line of text with (subdomain.)example.com(/suburl), without any beginning of http/https
 ```
 example.com/wekan
 ```
