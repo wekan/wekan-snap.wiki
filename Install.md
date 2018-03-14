@@ -2,6 +2,74 @@
 
 # Install
 
+Complete example for CentOS 7, with Caddy automatic Let's Encrypt SSL. For other operating systems, see [Snapcraft website](https://snapcraft.io).
+
+Sources:
+- [Experimental CentOS7 snap](https://copr.fedorainfracloud.org/coprs/ngompa/snapcore-el7/) and [Forum post](https://forum.snapcraft.io/t/install-snapd-on-centos/1495/21)
+- [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
+
+
+### 1) Use root
+```
+sudo su
+```
+
+### 2) Update yum cache
+```
+yum makecache fast
+```
+
+### 3) Install Snap
+```
+yum install yum-plugin-copr epel-release
+
+yum copr enable ngompa/snapcore-el7
+
+yum install snapd
+
+systemctl enable --now snapd.socket
+```
+
+### 4) Install Wekan
+```
+snap install wekan
+
+snap set wekan root-url="https://example.com/wekan"
+```
+
+### 5) Wekan runs on local port 3001, caddy proxies to there
+```
+snap set wekan port='3001'
+
+systemctl restart snap.wekan.wekan
+```
+
+### 6) Install Wekan updates automatically between 02:00AM and 04:00AM
+```
+snap set core refresh.schedule=02:00-04:00
+```
+
+### 7) Add domain to Caddy config
+```
+nano /var/snap/wekan/common/Caddyfile
+```
+
+### 8) Replace first top line of text with this, without any beginning of http/https
+```
+example.com/wekan
+```
+
+### 9) Enable Caddy automatic https
+```
+snap set wekan caddy-enabled='true'
+```
+
+
+***
+
+
+# Older install docs
+
 ```
 $ sudo snap install wekan
 ```
@@ -9,7 +77,6 @@ $ sudo snap install wekan
 IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORKS CORRECTLY. More info at [Supported settings keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys).
 
 **IMPORTANT: Wekan Snap is bleeding edge, so any commits made to the wekan repository are pushed to the snap directly. Decide for yourself if you want to run wekan snap in production**  
-
 
 Make sure you have connected all interfaces, check more by calling
 
