@@ -4,11 +4,6 @@
 
 Wekan with Caddy automatic Let's Encrypt SSL.
 
-Sources:
-- [Experimental CentOS7 snap](https://copr.fedorainfracloud.org/coprs/ngompa/snapcore-el7/) and [Forum post](https://forum.snapcraft.io/t/install-snapd-on-centos/1495/21)
-- [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
-
-
 ### 1) Use root
 ```
 sudo su
@@ -22,6 +17,10 @@ apt install snapd
 ```
 
 b) CentOS 7
+
+Sources:
+- [Experimental CentOS7 snap](https://copr.fedorainfracloud.org/coprs/ngompa/snapcore-el7/) and [Forum post](https://forum.snapcraft.io/t/install-snapd-on-centos/1495/21)
+
 ```
 yum makecache fast
 
@@ -71,6 +70,10 @@ example.com/wekan
 ```
 snap set wekan caddy-enabled='true'
 ```
+
+### 9) Done.
+
+For alternative settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
 
 
 ***
