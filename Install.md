@@ -80,7 +80,7 @@ download.example.com {
 	browse
 }
 ```
-
+[More Caddyfile examples](https://github.com/caddyserver/examples)
 
 ### 8) Enable Caddy automatic https
 ```
