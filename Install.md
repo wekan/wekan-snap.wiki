@@ -65,6 +65,23 @@ nano /var/snap/wekan/common/Caddyfile
 example.com/wekan
 ```
 
+More complete example of multiple websites:
+```
+boards.example.com {
+	proxy / localhost:3001 {
+	  websocket
+	  transparent
+	}
+}
+
+# Static directory listing
+download.example.com {
+	root /var/snap/wekan/common/download.example.ccom
+	browse
+}
+```
+
+
 ### 8) Enable Caddy automatic https
 ```
 snap set wekan caddy-enabled='true'
