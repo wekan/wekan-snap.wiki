@@ -75,9 +75,10 @@ boards.example.com {
 	}
 }
 
-# Static directory listing
+# Static directory listing.
+# Files have these permissions: chown root:root /var/snap/wekan/common/download.example.com
 download.example.com {
-	root /var/snap/wekan/common/download.example.ccom
+	root /var/snap/wekan/common/download.example.com
 	browse
 }
 ```
