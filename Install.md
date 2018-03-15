@@ -64,8 +64,9 @@ nano /var/snap/wekan/common/Caddyfile
 ```
 example.com/wekan
 ```
+[MORE Caddyfile EXAMPLES](https://github.com/caddyserver/examples)
 
-More complete example of multiple websites:
+Another example with of multiple websites:
 ```
 boards.example.com {
 	proxy / localhost:3001 {
@@ -80,7 +81,6 @@ download.example.com {
 	browse
 }
 ```
-[More Caddyfile examples](https://github.com/caddyserver/examples)
 
 ### 8) Enable Caddy automatic https
 ```
