@@ -34,8 +34,11 @@ disable-mongodb: Disable mongodb service: use only if binding to
 		 database outside of Wekan snap. Valid values: [true,false]
 		 Default value: 'false'
 caddy-enabled:   Enable caddy service (caddy - Every Site on HTTPS).
-                 for personal non-commercial use only,
-                 see https://caddyserver.com/products/licenses .
+                 see https://caddyserver.com/products/licenses and
+                 https://github.com/wekan/wekan-snap/issues/39 ,
+                 use personal non-commercial license or
+                 contact Wekan maintainer x@xet7.org about enabling
+                 commercial license for Caddy.
                  Set to 'true' to enable caddy.
 		 caddy settings are handled through
                  /var/snap/wekan/common/Caddyfile
