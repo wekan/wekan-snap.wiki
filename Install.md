@@ -1,8 +1,6 @@
 [Ubuntu snap bug reports and feature requests](https://github.com/wekan/wekan-snap/issues)
 
-# Install
-
-Wekan with Caddy automatic Let's Encrypt SSL.
+# Install Wekan
 
 ### 1) Use root
 ```
@@ -43,17 +41,27 @@ snap install wekan
 snap set wekan root-url="https://example.com/wekan"
 ```
 
-### 4) Wekan runs on local port 3001, caddy proxies to there
+### 4) Set port where Wekan runs, for example 80 if http, or local port 3001, if running behing proxy like Caddy
 ```
 snap set wekan port='3001'
 
 systemctl restart snap.wekan.wekan
 ```
 
-### 5) Install Wekan updates automatically between 02:00AM and 04:00AM
+### 5) Install all Snap updates automatically between 02:00AM and 04:00AM
 ```
 snap set core refresh.schedule=02:00-04:00
 ```
+
+# Optional: Install Caddy - Every Site on HTTPS
+
+a) Personal non-commercial use only, included
+
+b) Commercial use: see https://caddyserver.com/products/licenses
+   and [commercial usage snap issue](https://github.com/wekan/wekan-snap/issues/39),
+   contact Wekan maintainer x@xet7.org about how to enable commercial version
+   of caddy.
+
 
 ### 6) Add domain to Caddy config
 ```
