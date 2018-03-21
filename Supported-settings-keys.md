@@ -40,7 +40,8 @@ caddy-enabled:   Enable caddy service (caddy - Every Site on HTTPS).
 		 caddy settings are handled through
                  /var/snap/wekan/common/Caddyfile
 		 Default value: 'false'
-caddy-bind-port: Port on which caddy will expect proxy, same value will be also set in Caddyfile
+caddy-bind-port: Port on which caddy will expect proxy, same value
+                 will be also set in Caddyfile
 		 Default value: '3001'
 ```
 
