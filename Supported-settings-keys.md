@@ -33,8 +33,12 @@ port:		 port wekan is exposed at
 disable-mongodb: Disable mongodb service: use only if binding to
 		 database outside of Wekan snap. Valid values: [true,false]
 		 Default value: 'false'
-caddy-enabled:   Enable caddy service (caddy - Every Site on HTTPS). Set to 'true' to enable caddy
-		 caddy settings are handled through /var/snap/wekan/common/Caddyfile
+caddy-enabled:   Enable caddy service (caddy - Every Site on HTTPS).
+                 for personal non-commercial use only,
+                 see https://caddyserver.com/products/licenses .
+                 Set to 'true' to enable caddy.
+		 caddy settings are handled through
+                 /var/snap/wekan/common/Caddyfile
 		 Default value: 'false'
 caddy-bind-port: Port on which caddy will expect proxy, same value will be also set in Caddyfile
 		 Default value: '3001'
