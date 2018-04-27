@@ -38,7 +38,7 @@ See [Snapcraft website](https://snapcraft.io).
 ```
 snap install wekan
 
-snap set wekan root-url="https://example.com/wekan"
+snap set wekan root-url="https://example.com/something"
 ```
 
 ### 4) Set port where Wekan runs, for example 80 if http, or local port 3001, if running behing proxy like Caddy
