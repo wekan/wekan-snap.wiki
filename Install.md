@@ -1,5 +1,19 @@
 [Ubuntu snap bug reports and feature requests](https://github.com/wekan/wekan-snap/issues)
 
+# Distro specific info how to install Snap on 64bit Linux
+
+https://snapcraft.io
+
+- Debian, Ubuntu and Linux Mint based distro
+- Arch
+- Fedora
+- Solus
+- OpenSUSE
+- Gentoo
+- Manjaro
+- Elementary OS
+- CentOS 7, instructions below
+
 # Install Wekan
 
 ### 1) Use root
