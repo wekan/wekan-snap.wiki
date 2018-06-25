@@ -116,6 +116,16 @@ snap set wekan caddy-enabled='true'
 For alternative settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
 
 
+## MongoDB CLI
+
+1) Install MongoDB 3.2.x tools, and run on CLI:
+
+`mongo --port 27019`
+
+## Automatic upgrades of Wekan
+
+Automatic upgrades happen sometime after Wekan is released, or at scheduled time, or with `sudo snap refresh`
+
 ***
 
 
