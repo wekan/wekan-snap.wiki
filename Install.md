@@ -67,6 +67,8 @@ systemctl restart snap.wekan.wekan
 snap set core refresh.schedule=02:00-04:00
 ```
 
+Automatic upgrades happen sometime after Wekan is released, or at scheduled time, or with `sudo snap refresh`
+
 # Optional: Install Caddy - Every Site on HTTPS
 
 a) Personal non-commercial use only, included
@@ -121,10 +123,6 @@ For alternative settings, see [Supported Settings Keys](https://github.com/wekan
 1) Install MongoDB 3.2.x tools, and run on CLI:
 
 `mongo --port 27019`
-
-## Automatic upgrades of Wekan
-
-Automatic upgrades happen sometime after Wekan is released, or at scheduled time, or with `sudo snap refresh`
 
 ***
 
