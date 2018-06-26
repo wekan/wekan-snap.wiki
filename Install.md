@@ -113,9 +113,11 @@ download.example.com {
 snap set wekan caddy-enabled='true'
 ```
 
-### 9) Done.
+## 9) Email and Other Settings
 
-For alternative settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
+[Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
+
+For other settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
 
 
 ## MongoDB CLI
@@ -229,6 +231,3 @@ You will probably want to restrict the snap updates to specific time-windows. Yo
 $ sudo snap set core refresh.schedule=02:00-04:00
 ```
 
-## Troubleshooting Email
-
-[Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
