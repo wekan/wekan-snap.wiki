@@ -55,6 +55,8 @@ snap install wekan
 snap set wekan root-url="https://example.com/something"
 ```
 
+[MORE ROOT-URL EXAMPLES](https://github.com/wekan/wekan/wiki/Settings)
+
 ### 4) Set port where Wekan runs, for example 80 if http, or local port 3001, if running behing proxy like Caddy
 ```
 snap set wekan port='3001'
@@ -224,12 +226,3 @@ $ sudo systemctl restart snap.wekan.wekan
 ```
 
 When running without any additional settings, Wekan is at http://localhost:8080
-
-## Setting Snap Core Update Schedule
-
-You will probably want to restrict the snap updates to specific time-windows. You can do this by calling: 
-
-```
-$ sudo snap set core refresh.schedule=02:00-04:00
-```
-
