@@ -119,6 +119,18 @@ snap set wekan caddy-enabled='true'
 
 For other settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
 
+## 10) Reboot
+
+## 11) Disable and enable wekan
+
+```
+$ sudo snap disable wekan
+$ sudo snap enable wekan
+```
+If you use the mongodb port for another app, then, change it too:
+```
+$ sudo snap set wekan mongodb-port=27019
+```
 
 ## MongoDB CLI
 
@@ -209,16 +221,6 @@ $ sudo snap set wekan port="<your_port>"
 
 ```
 $ sudo systemctl restart snap.wekan.wekan
-```
-
-## If it's not working
-
-Probably you'll use the mongodb port for another app, then, change it too:
-
-```
-$ sudo snap set wekan mongodb-port=27019
-$ sudo snap disable wekan
-$ sudo snap enable wekan
 ```
 
 When running without any additional settings, Wekan is at http://localhost:8080
