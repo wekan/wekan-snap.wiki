@@ -25,5 +25,7 @@ You can see crontab syntax help at https://crontab.guru
 
 `snap` is the command, and `/var/snap` is where data is stored.
 
+## Future snap features for permissions
+
 For more advanced user permission control in snap, sometime new features will be added:<br />
 https://forum.snapcraft.io/t/multiple-users-and-groups-in-snaps/1461/3
