@@ -22,8 +22,10 @@ mongodb-bind-ip: mongodb binding ip address: eg 127.0.0.1 for localhost
 mongodb-port:    mongodb binding port: eg 27017 when using localhost
 		 Default value: '27019'
 mail-url:	 wekan mail binding
+		 Example: 'smtps://user:pass@mailserver.examples.com:453/'
 		 Default value: 'smtp://user:pass@mailserver.examples.com:25/'
 mail-from:	 wekan's admin mail from name email address
+		 For example: 'Boards Support <support@example.com>'
 		 Default value: 'wekan-admin@example.com'
 root-url:	 wekan's root url, eg http://127.0.0.1, https://example.com,
 		 https://wekan.example.com, http://example.com/wekan
