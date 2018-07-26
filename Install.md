@@ -117,6 +117,11 @@ snap set wekan caddy-enabled='true'
 
 ## 9) Email and Other Settings
 
+```
+sudo snap set wekan mail-url='smtps://user:pass@mailserver.example.com:453'
+sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
+```
+
 [Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
 
 For other settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
