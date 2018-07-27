@@ -71,6 +71,17 @@ snap set core refresh.schedule=02:00-04:00
 
 Automatic upgrades happen sometime after Wekan is released, or at scheduled time, or with `sudo snap refresh`
 
+### 6) Email and Other Settings
+
+```
+sudo snap set wekan mail-url='smtps://user:pass@mailserver.example.com:453'
+sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
+```
+
+[Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
+
+For other settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
+
 # Optional: Install Caddy - Every Site on HTTPS
 
 a) Personal non-commercial use only, included
@@ -81,12 +92,12 @@ b) Commercial use: see https://caddyserver.com/products/licenses
    of caddy.
 
 
-### 6) Add domain to Caddy config
+### 7) Add domain to Caddy config
 ```
 nano /var/snap/wekan/common/Caddyfile
 ```
 
-### 7) Replace first top line of text with (subdomain.)example.com(/suburl), without any beginning of http/https
+### 8) Replace first top line of text with (subdomain.)example.com(/suburl), without any beginning of http/https
 ```
 example.com/wekan
 ```
@@ -110,22 +121,10 @@ download.example.com {
 }
 ```
 
-### 8) Enable Caddy automatic https
+### 9) Enable Caddy automatic https
 ```
 snap set wekan caddy-enabled='true'
 ```
-
-## 9) Email and Other Settings
-
-```
-sudo snap set wekan mail-url='smtps://user:pass@mailserver.example.com:453'
-sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
-```
-
-[Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
-
-For other settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys)
-
 ## 10) Reboot
 
 ## 11) Disable and enable wekan
