@@ -48,6 +48,20 @@ caddy-enabled:   Enable caddy service (caddy - Every Site on HTTPS).
 caddy-bind-port: Port on which caddy will expect proxy, same value
                  will be also set in Caddyfile
 		 Default value: '3001'
+with-api:        To enable the API of wekan. If API is disabled,
+                 exporting board to JSON does not work.
+                 Default value: 'true'
+content-policy-enabled: Enable browser policy and allow one
+                 trusted URL that can have iframe that has
+                 Wekan embedded inside.
+                 Setting this to false is not recommended,
+                 it also disables all other browser policy protections
+                 and allows all iframing etc. See wekan/server/policy.js
+                 Default value: 'true'
+trusted-url:     When browser policy is enabled, HTML code at this URL
+                 can have iframe that embeds Wekan inside.
+                 Example: trusted-url='https://example.com'
+                 Default value: ''
 ```
 
 **When settings are changed, wekan/mongo/caddy services are automatically restarted for changes to take effect.**
