@@ -14,6 +14,20 @@ sudo snap disable wekan
 
 sudo snap remove wekan
 ```
+OPTIONAL ALTERNATIVE WAY, NOT REQUIRED: Disable some services of wekan using systemd:
+```
+sudo systemctl stop snap.wekan.wekan
+
+sudo systemctl stop snap.wekan.mongodb
+
+sudo systemctl stop snap.wekan.caddy
+
+sudo systemctl disable snap.wekan.wekan
+
+sudo systemctl disable snap.wekan.mongodb
+
+sudo systemctl disable snap.wekan.caddy
+```
 Uninstall snap at CentOS:
 ```
 sudo systemctl disable --now snapd.socket
