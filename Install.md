@@ -138,6 +138,12 @@ If you use the mongodb port for another app, then, change it too:
 $ sudo snap set wekan mongodb-port=27019
 ```
 
+## 12) Add users
+
+[Add users](https://github.com/wekan/wekan/wiki/Adding-users)
+
+[Forgot Password](https://github.com/wekan/wekan/wiki/Forgot-Password)
+
 ## MongoDB CLI
 
 1) Install MongoDB 3.2.x tools, and run on CLI:
