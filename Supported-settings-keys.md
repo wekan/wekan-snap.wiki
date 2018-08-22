@@ -62,6 +62,13 @@ trusted-url:     When browser policy is enabled, HTML code at this URL
                  can have iframe that embeds Wekan inside.
                  Example: trusted-url='https://example.com'
                  Default value: ''
+webhooks-attributes: What to send to Outgoing Webhook, or leave out.
+                 Example, that includes all that are default: 
+                   cardId,listId,oldListId,boardId,comment,user,card,commentId .
+                 To enable the Webhooks Attributes of Wekan:
+                   snap set wekan webhooks-attributes=cardId,listId,oldListId,boardId,comment,user,card,commentId
+                 Disable the Webhooks Attributest of Wekan to send all default ones:
+                   snap set wekan webhooks-attributes=''
 ```
 ## [Matomo web analytics](https://matomo.org) integration
 Example:
