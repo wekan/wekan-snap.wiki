@@ -51,7 +51,7 @@ caddy-bind-port: Port on which caddy will expect proxy, same value
 with-api:        To enable the API of wekan. If API is disabled,
                  exporting board to JSON does not work.
                  Default value: 'true'
-content-policy-enabled: Enable browser policy and allow one
+browser-policy-enabled: Enable browser policy and allow one
                  trusted URL that can have iframe that has
                  Wekan embedded inside.
                  Setting this to false is not recommended,
@@ -63,5 +63,25 @@ trusted-url:     When browser policy is enabled, HTML code at this URL
                  Example: trusted-url='https://example.com'
                  Default value: ''
 ```
+## [Matomo web analytics](https://matomo.org) integration
+Example:
+```
+sudo snap set wekan matomo-address='https://matomo.example.com/'
+sudo snap set wekan matomo-site-id='25'
+sudo snap set wekan matomo-with-username='true'
+sudo snap set wekan matomo-do-not-track='false'
+```
+Matomo settings keys:
+```
+matomo-address:  The address of the server where matomo is hosted
+                 No value set, using default value: ''
+matomo-site-id:  The value of the site ID given in matomo server for wekan
+                 No value set, using default value: ''
+matomo-do-not-track: The option do not track which enables users to not be tracked by matomo
+		 Current value set to: 'true', (default value: 'true')
+matomo-with-username: The option that allows matomo to retrieve the username
+		 Current value set to: 'false', (default value: 'false')
+```
+
 
 **When settings are changed, wekan/mongo/caddy services are automatically restarted for changes to take effect.**
