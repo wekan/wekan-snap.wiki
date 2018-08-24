@@ -86,7 +86,7 @@ Other Integrations and settings
 
 See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys), including:
 
-## OAuth2: [Rocket.Chat providing OAuth2 login to Wekan](https://github.com/wekan/wekan/wiki/OAuth2). 
+## [Rocket.Chat providing OAuth2 login to Wekan](https://github.com/wekan/wekan/wiki/OAuth2). 
 
 Also, if you have Rocket.Chat using LDAP/SAML/Google/etc for logging into Rocket.Chat, then same users can login to Wekan when Rocket.Chat is providing OAuth2 login to Wekan. 
 
