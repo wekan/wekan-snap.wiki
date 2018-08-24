@@ -80,11 +80,9 @@ sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
 
 [Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
 
-## Matomo Web Analytics integration
+## [Matomo Web Analytics integration](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#matomo-web-analytics-integration)
 
-Other Integrations and settings
-
-See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys), including:
+See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#matomo-web-analytics-integration)
 
 ## [Rocket.Chat providing OAuth2 login to Wekan](https://github.com/wekan/wekan/wiki/OAuth2). 
 
