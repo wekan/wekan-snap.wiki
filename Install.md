@@ -80,13 +80,15 @@ sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
 
 [Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
 
-# Other Integrations and settings
+## Matomo Web Analytics integration
 
-For other settings, see [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys), including:
+Other Integrations and settings
 
-- [Rocket.Chat providing OAuth2 login to Wekan](https://github.com/wekan/wekan/wiki/OAuth2). Also, if you have Rocket.Chat using LDAP/SAML/Google/etc for logging into Rocket.Chat, then same users can login to Wekan when Rocket.Chat is providing OAuth2 login to Wekan.
+See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys), including:
 
-- Matomo Web Analytics integration.
+## OAuth2: [Rocket.Chat providing OAuth2 login to Wekan](https://github.com/wekan/wekan/wiki/OAuth2). 
+
+Also, if you have Rocket.Chat using LDAP/SAML/Google/etc for logging into Rocket.Chat, then same users can login to Wekan when Rocket.Chat is providing OAuth2 login to Wekan. 
 
 # Optional: Install Caddy - Every Site on HTTPS
 
