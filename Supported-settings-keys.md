@@ -70,6 +70,12 @@ webhooks-attributes: What to send to Outgoing Webhook, or leave out.
                  Disable the Webhooks Attributest of Wekan to send all default ones:
                  snap set wekan webhooks-attributes=''
 ```
+## Rocket.Chat providing OAuth2 login to Wekan
+
+Also, if you have Rocket.Chat using LDAP/SAML/Google/etc for logging into Rocket.Chat, then same users can login to Wekan when Rocket.Chat is providing OAuth2 login to Wekan.
+
+[OAuth2 Login Docs](https://github.com/wekan/wekan/wiki/OAuth2)
+
 ## [Matomo web analytics](https://matomo.org) integration
 Example:
 ```
