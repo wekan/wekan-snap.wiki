@@ -1,13 +1,4 @@
-# This all is older way to make releases. Does not work currently.
-
-## Push package to snap store
-```
-sudo snapcraft push wekan_1.*_amd64.snap
-```
-## Publish at snap store
-
-https://dashboard.snapcraft.io/dev/snaps/7867
-
+# Older way to make releases, does not work.
 
 ***
 
