@@ -28,7 +28,7 @@ sudo ln -s /usr/local/lib/python3.5/dist-packages/snapcraft-2.43-py3.5.egg/share
 ```
 ## Build package
 ```
-cd ~/repos/myproject
+cd ~/repos/wekan
 sudo snapcraft
 ```
 
