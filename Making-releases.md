@@ -31,3 +31,11 @@ sudo ln -s /usr/local/lib/python3.5/dist-packages/snapcraft-2.43-py3.5.egg/share
 cd ~/repos/myproject
 sudo snapcraft
 ```
+
+## Push package to snap store
+```
+sudo snapcraft push wekan_1.*_amd64.snap
+```
+## Publish at snap store
+
+https://dashboard.snapcraft.io/dev/snaps/7867
