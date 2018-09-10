@@ -107,8 +107,7 @@ nano /var/snap/wekan/common/Caddyfile
 
 Example Caddyfile config.
 
-"alpn http/1.1" is because Firefox Inspect Console does not support http/2, so turning it off 
-so that Firefox would not show wss websocket errors. Chrome console supports http/2.
+"alpn http/1.1" is because Firefox Inspect Console does not support http/2, so [turning it off](https://github.com/wekan/wekan/issues/934) so that Firefox would not show wss websocket errors. Chrome console supports http/2.
 ```
 boards.example.com {
 	tls {
