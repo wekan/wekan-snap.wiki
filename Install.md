@@ -104,21 +104,25 @@ nano /var/snap/wekan/common/Caddyfile
 ```
 
 ### 8) Replace first top line of text with (subdomain.)example.com(/suburl), without any beginning of http/https
-```
-example.com/wekan
-```
-[MORE Caddyfile EXAMPLES](https://github.com/caddyserver/examples)
 
-Another example with of multiple websites:
+Example Caddyfile config.
+
+"alpn http/1.1" is because Firefox Inspect Console does not support http/2, so turning it off 
+so that Firefox would not show wss websocket errors. Chrome console supports http/2.
 ```
 boards.example.com {
+	tls {
+	  alpn http/1.1
+	}
+
 	proxy / localhost:3001 {
 	  websocket
 	  transparent
 	}
 }
-
-# Static directory listing.
+```
+Caddyfile example of static directory listing:
+```
 # Files have these permissions:
 #   chown root:root /var/snap/wekan/common/download.example.com
 download.example.com {
@@ -126,6 +130,7 @@ download.example.com {
 	browse
 }
 ```
+[MORE Caddyfile EXAMPLES](https://github.com/caddyserver/examples)
 
 ### 9) Enable Caddy automatic https
 ```
