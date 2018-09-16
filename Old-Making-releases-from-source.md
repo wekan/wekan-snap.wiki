@@ -1,6 +1,6 @@
 # Installing snapcraft from source
 
-This is because [snap build servers are broken](https://github.com/wekan/wekan-snap/issues/58) and [snapcraft has bug](https://forum.snapcraft.io/t/permission-denied-when-building-with-snapcore-snapcraft/7186/14?u=xet7) that has [fix that is not released to snap channel yet](https://github.com/snapcore/snapcraft/pull/2240).
+This is old and already fixed, was only needed when [snap build servers were broken](https://github.com/wekan/wekan-snap/issues/58) and [snapcraft had bug](https://forum.snapcraft.io/t/permission-denied-when-building-with-snapcore-snapcraft/7186/14?u=xet7) that has [fix that was not released to snap channel yet](https://github.com/snapcore/snapcraft/pull/2240). All this is fixed now.
 
 So I removed snap version, and installed snapcraft from source, and it seems to work for me.
 
