@@ -12,8 +12,9 @@ export PATH="$PATH:/home/user/repos/snapcraft/bin"
 ```
 ## Install dependencies
 ```
-sudo apt install python3-yaml python3-tabulate python3-pymacaroons python3-progressbar \
-python3-requests-unixsocket python3-petname python3-pyelftools xdelta3
+sudo apt install python3-yaml python3-tabulate python3-pymacaroons \
+python3-progressbar python3-requests-unixsocket python3-petname \
+python3-pyelftools python3-click xdelta3
 ```
 ## Install snapcraft
 ```
