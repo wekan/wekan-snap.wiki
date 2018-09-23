@@ -5,7 +5,7 @@ If you:
 - do have backups
 - are not testing with production data
 
-You can try bleeding edge version of Wekan snap, that contains cool new features, and could be broken in many ways. Please report bugs with "Wekan Edge v1.x.x" with correct version number in issue number.
+You can try bleeding edge version of Wekan snap, that contains cool new features, and could be broken in many ways. Please [report bugs](https://github.com/wekan/wekan-snap/issues) with "Wekan Snap Edge v1.x.x" with correct version number in issue number.
 
 This is how you can try snap edge channel:
 ```
