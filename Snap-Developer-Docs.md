@@ -1,3 +1,5 @@
+[Snap Edge ChangeLog](https://github.com/wekan/wekan/blob/edge/CHANGELOG.md)
+
 If you:
 - are developer
 - do have backups
