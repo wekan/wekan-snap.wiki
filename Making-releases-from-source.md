@@ -33,6 +33,17 @@ sudo ln -s /usr/local/lib/python3.5/dist-packages/snapcraft-2.43-py3.5.egg/share
 cd ~/repos/wekan
 sudo snapcraft
 ```
+## Install snap package locally to test it
+```
+sudo snap install --dangerous wekan_1.*_amd64.snap
+```
+## Changing back to stable or edge snap
+
+https://github.com/wekan/wekan-snap/wiki/Snap-Developer-Docs
+
+## Login to snapcraft
+
+If you have access to publishing snaps.
 
 ## Push package to snap store
 ```
