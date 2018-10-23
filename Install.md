@@ -80,6 +80,10 @@ sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
 
 [Troubleshooting Email](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail)
 
+## LDAP
+
+See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#LDAP)
+
 ## [Matomo Web Analytics integration](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#matomo-web-analytics-integration)
 
 See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#matomo-web-analytics-integration)
