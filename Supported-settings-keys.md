@@ -8,6 +8,9 @@ $ snap set wekan <key name>='<key value>'
 ```
 sudo snap get wekan
 ```
+## LDAP
+
+Settings can be seen with command `wekan.help` and from repo https://github.com/wekan/wekan-ldap
 
 ## List of supported keys
 
