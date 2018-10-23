@@ -1,5 +1,3 @@
-# [Snap has bug, help welcome](https://github.com/wekan/wekan-snap/issues/64)
-
 [Wekan snap bug reports and feature requests](https://github.com/wekan/wekan-snap/issues)
 
 # Distro specific info how to install Snap on 64bit Linux
