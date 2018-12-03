@@ -64,6 +64,9 @@ caddy-bind-port: Port on which caddy will expect proxy, same value
 with-api:        To enable the API of wekan. If API is disabled,
                  exporting board to JSON does not work.
                  Default value: 'true'
+cors:            Set Access-Control-Allow-Origin header. Example:
+                 snap set wekan cors='*'
+                 Default value, disabled: ''
 browser-policy-enabled: Enable browser policy and allow one
                  trusted URL that can have iframe that has
                  Wekan embedded inside.
