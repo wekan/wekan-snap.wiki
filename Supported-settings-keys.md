@@ -16,6 +16,8 @@ sudo snap get wekan
 
 Example from setting listed at [this config file](https://raw.githubusercontent.com/wekan/wekan/devel/snap-src/bin/config):
 ```
+sudo snap set wekan ldap-enable='true'
+
 sudo snap set wekan default-authentication-method='ldap'
 
 sudo snap set wekan ldap-fullname-field='CN'
