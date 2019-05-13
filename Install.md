@@ -54,7 +54,7 @@ See [Snapcraft website](https://snapcraft.io).
 ```
 snap install wekan
 
-snap set wekan root-url="https://example.com/something"
+snap set wekan root-url='https://example.com/something'
 ```
 
 [MORE ROOT-URL EXAMPLES](https://github.com/wekan/wekan/wiki/Settings)
@@ -214,13 +214,13 @@ Full URL to your Wekan, for example:
 ### Run Wekan on local network on selected port on computer IP address
 
 ```
-$ sudo snap set wekan root-url="http://192.168.10.100:5000"
+$ sudo snap set wekan root-url='http://192.168.10.100:5000'
 ```
 
 ### Run Wekan only locally on selected port
 
 ```
-$ sudo snap set wekan root-url="http://localhost:5000"
+$ sudo snap set wekan root-url='http://localhost:5000'
 ```
 
 ### Nginx or Caddy webserver in front of Wekan
@@ -228,13 +228,13 @@ $ sudo snap set wekan root-url="http://localhost:5000"
 [Nginx](https://github.com/wekan/wekan/wiki/Nginx-Webserver-Config) or [Caddy](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config) is in front, full URL to real web address URL of Nginx or Caddy.
 
 ```
-$ sudo snap set wekan root-url="https://example.com"
+$ sudo snap set wekan root-url='https://example.com'
 ```
 
 or
 
 ```
-$ sudo snap set wekan root-url="https://example.com/wekan"
+$ sudo snap set wekan root-url='https://example.com/wekan'
 ```
 
 ## Port settings
@@ -242,7 +242,7 @@ $ sudo snap set wekan root-url="https://example.com/wekan"
 Localhost port where Wekan is running. This does not need to be exposed to Internet when running behind Nginx or Caddy.
 
 ```
-$ sudo snap set wekan port="<your_port>"
+$ sudo snap set wekan port='<your_port>'
 ```
 
 ## Restart Wekan after changes
