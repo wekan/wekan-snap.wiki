@@ -39,7 +39,7 @@ sudo snap start wekan.wekan
 ```
 sudo snap stop wekan.wekan
 
-mongorestore --drop --port 27019
+mongorestore --drop --noIndexRestore --port 27019
 
 sudo snap start wekan.wekan
 ```
