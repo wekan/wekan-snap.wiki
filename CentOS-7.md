@@ -1,6 +1,6 @@
 ## [DO NOT USE SNAP ON CENTOS 7](https://github.com/wekan/wekan-snap/issues/103#issuecomment-571223099)
 
-There is problems with [Snap package system on CentOS 7](https://github.com/wekan/wekan-snap/issues/103#issuecomment-571223099).
+There is problems with [Snap on CentOS 7](https://github.com/wekan/wekan-snap/issues/103#issuecomment-571223099), that can result in updating not working properly.
 
 So please do not use Wekan Snap on CentOS 7.
 
