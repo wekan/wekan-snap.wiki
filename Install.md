@@ -12,7 +12,7 @@ https://snapcraft.io
 - Gentoo
 - Manjaro
 - Elementary OS
-- CentOS 7, instructions below
+- [DO NOT USE SNAP ON CentOS 7](https://github.com/wekan/wekan-snap/wiki/CentOS-7)
 
 # Install Wekan
 
@@ -28,28 +28,7 @@ a) Debian or Ubuntu
 apt install snapd
 ```
 
-b) CentOS 7
-
-2019-11-12 If instead of Caddy you use Nginx in front of Wekan on CentOS 7, you should
-[disable selinux to prevent Nginx permission denied error](https://github.com/wekan/wekan/issues/2792).
-
-2018-11-05 Also see [new snapd on EPEL](https://forum.snapcraft.io/t/snapd-updates-in-fedora-epel-for-enterprise-linux/8310).
-
-Source: [Experimental CentOS7 snap](https://copr.fedorainfracloud.org/coprs/ngompa/snapcore-el7/) and [Forum post](https://forum.snapcraft.io/t/install-snapd-on-centos/1495/21)
-
-```
-yum makecache fast
-
-yum install yum-plugin-copr epel-release
-
-yum copr enable ngompa/snapcore-el7
-
-yum install snapd
-
-systemctl enable --now snapd.socket
-```
-
-c) Other distros
+b) Other distros
 
 See [Snapcraft website](https://snapcraft.io).
 
