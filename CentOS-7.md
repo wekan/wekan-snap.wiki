@@ -4,6 +4,8 @@ There is problems with [Snap on CentOS 7](https://github.com/wekan/wekan-snap/is
 
 So please do not use Wekan Snap on CentOS 7.
 
+While this is being debugged, you can use [Docker instead](https://github.com/wekan/wekan/issues/2888).
+
 Old CentOS 7 info below.
 
 ***
