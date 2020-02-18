@@ -4,7 +4,7 @@
 
 https://snapcraft.io
 
-- Debian, Ubuntu and Linux Mint based distro
+- Recommended: Newest 1) Ubuntu 2) Debian or 3) Linux Mint based distro
 - Arch
 - Fedora
 - Solus
