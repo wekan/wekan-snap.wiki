@@ -1,4 +1,6 @@
-[Wekan snap bug reports and feature requests](https://github.com/wekan/wekan-snap/issues)
+Snap for Linux, install to your own server or laptop. Automatic Updates. Only Standalone Wekan.
+
+If on Snap Stable automatic update breaks something, [report Wekan for Snap bugs and feature requests here](https://github.com/wekan/wekan-snap/issues), so it can be fixed on some automatic update. If security is critical, keep behind firewall, without any ports open to Internet.
 
 # Distro specific info how to install Snap on 64bit Linux
 
