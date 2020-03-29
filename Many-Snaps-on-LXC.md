@@ -1,6 +1,6 @@
 ## 1) Main Snap on bare metal
 
-[Install Wekan Snap](https://github.com/wekan/wekan-snap/wiki/Install) to newest Ubuntu bare metal server.
+[Install Wekan Snap](https://github.com/wekan/wekan-snap/wiki/Install) to newest Ubuntu bare metal server. Snaps have automatic updates.
 
 For example:
 ```
