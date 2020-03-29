@@ -12,7 +12,6 @@ For Let's Encrypt SSL, like this to `/var/snap/wekan/common/Caddyfile`. We will 
 ```
 boards.example.com {
 	tls {
-	    load /var/snap/wekan/common/certificates
 	    alpn http/1.1
 	}
 
