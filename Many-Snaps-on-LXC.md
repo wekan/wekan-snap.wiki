@@ -66,15 +66,15 @@ You can also add more lxc containers to different subdomains and proxy to them i
 ```
 lxc launch images:ubuntu/19.10 lxccontainername
 ```
-### Inside lxc container
+### Inside LXC container
 ```
 lxc exec lxccontainername -- /bin/bash
 ```
-### Running command in lxc
+### Running command in LXC
 ```
 lxc exec lxccontainername -- apt install p7zip-full
 ```
-### Limit RAM available to lxc
+### Limit RAM available to LXC
 ```
 lxc config set lxccontainername limits.memory 4GB
 ```
