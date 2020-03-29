@@ -90,6 +90,7 @@ lxc launch images:centos/7/amd64 centos
 lxc list -cns
 ```
 Result:
+```
 +---------------+---------+
 |     NAME      |  STATE  |
 +---------------+---------+
