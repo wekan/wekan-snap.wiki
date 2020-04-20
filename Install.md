@@ -54,8 +54,20 @@ systemctl restart snap.wekan.wekan
 ```
 snap set core refresh.schedule=02:00-04:00
 ```
+Update once a week at Sunday between 02:00AM and 04:00AM
+```
+snap set core refresh.schedule=sun,02:00-04:00
+```
+Update last Sunday of the month between 02:00AM and 04:00AM
+```
+snap set core refresh.schedule=sun5,02:00-04:00
+```
+[Update until specific day](https://snapcraft.io/docs/keeping-snaps-up-to-date#heading--refresh-hold) and other examples.
 
-You can also update [once a week, once a month, and until specific day](https://snapcraft.io/docs/keeping-snaps-up-to-date).
+If required, you can disable all Snap updates at `/etc/hosts` by adding a line:
+```
+127.0.0.1 api.snapcraft.io
+```
 
 Automatic upgrades happen sometime after Wekan is released, or at scheduled time, or with `sudo snap refresh`
 
