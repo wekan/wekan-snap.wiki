@@ -55,6 +55,8 @@ systemctl restart snap.wekan.wekan
 snap set core refresh.schedule=02:00-04:00
 ```
 
+You can also update [once a week, once a month, and until specific day](https://snapcraft.io/docs/keeping-snaps-up-to-date).
+
 Automatic upgrades happen sometime after Wekan is released, or at scheduled time, or with `sudo snap refresh`
 
 ### 6) Email and Other Settings
