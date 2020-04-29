@@ -14,7 +14,7 @@ https://snapcraft.io
 - Gentoo
 - Manjaro
 - Elementary OS
-- [DO NOT USE SNAP ON CentOS 7](https://github.com/wekan/wekan-snap/wiki/CentOS-7)
+- [CentOS 7, RHEL7 and newer](https://github.com/wekan/wekan-snap/wiki/CentOS-7)
 
 # Install Wekan
 
