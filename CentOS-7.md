@@ -13,15 +13,7 @@ Alternatives:
 
 https://snapcraft.io
 
-- Debian, Ubuntu and Linux Mint based distro
-- Arch
-- Fedora
-- Solus
-- OpenSUSE
-- Gentoo
-- Manjaro
-- Elementary OS
-- CentOS 7, instructions below
+- CentOS 7, RHEL7 and newer, instructions below
 
 # Install Wekan
 
