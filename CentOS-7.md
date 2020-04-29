@@ -32,13 +32,6 @@ sudo su
 
 ### 2) Install snap
 
-a) Debian or Ubuntu
-```
-apt install snapd
-```
-
-b) CentOS 7
-
 2019-11-12 If instead of Caddy you use Nginx in front of Wekan on CentOS 7, you should
 [disable selinux to prevent Nginx permission denied error](https://github.com/wekan/wekan/issues/2792).
 
@@ -58,15 +51,11 @@ yum install snapd
 systemctl enable --now snapd.socket
 ```
 
-c) Other distros
-
-See [Snapcraft website](https://snapcraft.io).
-
 ### 3) Install Wekan. Set URL like (subdomain.)example.com(/suburl)
 ```
 snap install wekan
 
-snap set wekan root-url='https://example.com/something'
+snap set wekan root-url='https://boards.example.com'
 ```
 
 [MORE ROOT-URL EXAMPLES](https://github.com/wekan/wekan/wiki/Settings)
