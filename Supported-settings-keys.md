@@ -4,6 +4,11 @@ Wekan supports settings key values:
 $ snap set wekan <key name>='<key value>'
 
 ```
+## List all possible settings
+```
+$ wekan.help | less
+```
+
 ## List your current snap settings
 ```
 sudo snap get wekan
