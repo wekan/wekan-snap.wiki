@@ -38,7 +38,7 @@ http://boards.example.com https://boards.example.com {
 ## 2) New LXC container
 So when I start new lxc container:
 ```
-lxc launch images:ubuntu/19.10 lxccontainername
+lxc launch images:ubuntu/20.04 lxccontainername
 ```
 ## 3) Snapd and Wekan
 Then I go inside container and install snapd:
@@ -63,7 +63,7 @@ You can also add more lxc containers to different subdomains and proxy to them i
 
 ### New Ubuntu container
 ```
-lxc launch images:ubuntu/19.10 lxccontainername
+lxc launch images:ubuntu/20.04 lxccontainername
 ```
 ### Inside LXC container
 ```
