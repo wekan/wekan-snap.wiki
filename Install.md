@@ -6,7 +6,7 @@ If on Snap Stable automatic update breaks something, [report Wekan for Snap bugs
 
 https://snapcraft.io
 
-- Recommended: Newest 1) Ubuntu 2) Debian or 3) Linux Mint based distro
+- Recommended: Newest 1) Ubuntu 2) Debian based distro
 - Arch
 - Fedora
 - Solus
