@@ -94,14 +94,6 @@ Also, if you have Rocket.Chat using LDAP/SAML/Google/etc for logging into Rocket
 
 # Optional: Install Caddy - Every Site on HTTPS
 
-a) Personal non-commercial use only, included
-
-b) Commercial use: see https://caddyserver.com/products/licenses
-   and [commercial usage issue](https://github.com/wekan/wekan-snap/issues/39),
-   contact Wekan maintainer x@xet7.org about how to enable commercial version
-   of caddy.
-
-
 ### 7) Add domain to Caddy config
 ```
 nano /var/snap/wekan/common/Caddyfile
