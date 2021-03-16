@@ -38,7 +38,7 @@ See [Snapcraft website](https://snapcraft.io).
 ```
 snap install wekan
 
-snap set wekan root-url='https://example.com/something'
+snap set wekan root-url='https://wekan.example.com'
 ```
 
 [MORE ROOT-URL EXAMPLES](https://github.com/wekan/wekan/wiki/Settings)
