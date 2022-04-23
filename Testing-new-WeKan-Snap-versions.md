@@ -1,5 +1,6 @@
 Please:
 - Test does WeKan on some non-stable channel work, [add a new issue](https://github.com/wekan/wekan-snap/issues) about can it be added to stable channel.
+- Check [is there PR about fixing some bug already](https://github.com/wekan/wekan/pulls)
 - Please report bugs [by adding a new issue](https://github.com/wekan/wekan-snap/issues).
 - Make backups first, so you are not using your only copy of production data
 - Have time to test
