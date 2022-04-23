@@ -1,15 +1,51 @@
 [Snap Edge ChangeLog](https://github.com/wekan/wekan/blob/edge/CHANGELOG.md)
 
 If you:
-- are developer
-- do have backups
-- are not testing with production data
+- Make backups first, so you are not using your only copy of production data
+- Have time to test
 
-You can try bleeding edge version of Wekan snap, that contains cool new features, and could be broken in many ways. Please [report bugs](https://github.com/wekan/wekan-snap/issues) with "Wekan Snap Edge v1.x.x" with correct version number in issue number.
+You can try bleeding edge versions of Wekan Snap, that contains cool new features, and could be broken in many ways. Please [report bugs](https://github.com/wekan/wekan-snap/issues) with "Wekan Snap Edge v1.x.x" with correct version number in issue number. Sometimes Snap builds fail, so then there is no package file to upload to Snap store at all, only successfully built are visible at Snap store. Successfully built does not mean that every feature works.
 
-This is how you can try snap edge channel:
+[Changing between WeKan and WeKan Gantt GPL](https://github.com/wekan/wekan/issues/2870#issuecomment-721364824)
+
+## 1) Stop WeKan
+
 ```
-sudo snap refresh wekan --edge --amend
+sudo snap stop wekan
+```
+or 
+```
+sudo snap stop wekan
+```
+
+## 1) Create Backup
+
+1.1 Backup settings:
+
+```
+sudo snap get wekan > snap-settings.txt
+```
+or
+```
+sudo snap get wekan-gantt-gpl > snap-settings.txt
+```
+1.1 https://github.com/wekan/wekan/wiki/Backup
+
+1.2 Copy files to safe place from /var/snap/wekan/common or /var/snap/wekan-gantt-gpl/common . There could be some board attachments etc.
+
+## 2) Check what is available at various channels
+
+https://snapcraft.io/wekan
+
+https://snapcraft.io/wekan-gantt-gpl
+
+- Stable: Current working version
+- Beta: Maybe work, or not
+- Edge: Newest that did build, no idea does it work or not
+
+This is how you can try snap beta channel:
+```
+sudo snap refresh wekan --beta --amend
 ```
 This is how to change back to snap stable channel, that most Wekan users have installed:
 ```
@@ -17,21 +53,7 @@ sudo snap refresh wekan --stable --amend
 ```
 Wekan stable versions are numbered v1.x
 
-## Wekan code repo edge branch
-
-https://github.com/wekan/wekan/tree/edge
-
 ## Other docs
 
 * [Adding Snap settings to code](https://github.com/wekan/wekan/wiki/Adding-new-Snap-settings-to-code)
 * [Wekan Developer Docs](https://github.com/wekan/wekan/wiki/Developer-Documentation)
-
-## Docker
-
-There is also docker edge tag.
-```
-image: quay.io/wekan/wekan:edge
-```
-Change it to docker-compose.yml file at https://github.com/wekan/wekan-mongodb
-
-More Docker info: https://github.com/wekan/wekan/wiki/Docker
