@@ -15,12 +15,12 @@ sudo snap stop wekan
 ```
 or 
 ```
-sudo snap stop wekan
+sudo snap stop wekan-gantt-gpl
 ```
 
-## 1) Create Backup
+## 2) Create Backup
 
-1.1 Backup settings:
+### 2.1 Backup settings:
 
 ```
 sudo snap get wekan > snap-settings.txt
@@ -29,11 +29,12 @@ or
 ```
 sudo snap get wekan-gantt-gpl > snap-settings.txt
 ```
-1.1 https://github.com/wekan/wekan/wiki/Backup
 
-1.2 Copy files to safe place from /var/snap/wekan/common or /var/snap/wekan-gantt-gpl/common . There could be some board attachments etc.
+### 2.2 https://github.com/wekan/wekan/wiki/Backup
 
-## 2) Check what is available at various channels
+### 2.3 Copy files to safe place from /var/snap/wekan/common or /var/snap/wekan-gantt-gpl/common . There could be some board attachments etc.
+
+## 3) Check what is available at various channels
 
 https://snapcraft.io/wekan
 
@@ -52,6 +53,25 @@ This is how to change back to snap stable channel, that most Wekan users have in
 sudo snap refresh wekan --stable --amend
 ```
 Wekan stable versions are numbered v1.x
+
+## 4) Update all Snaps to newest on that channel
+
+[Check you don't have Snap updates disabled](https://github.com/wekan/wekan-snap/wiki/Automatic-update-schedule#if-required-you-can-disable-all-snap-updates)
+
+```
+sudo snap refresh
+
+```
+
+## 5) Start WeKan
+
+```
+sudo snap stop wekan
+```
+or 
+```
+sudo snap stop wekan-gantt-gpl
+```
 
 ## Other docs
 
