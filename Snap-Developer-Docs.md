@@ -1,7 +1,3 @@
-[Snap Edge ChangeLog](https://github.com/wekan/wekan/blob/edge/CHANGELOG.md)
-
-# Testing new WeKan versions
-
 Please:
 - Make backups first, so you are not using your only copy of production data
 - Have time to test
