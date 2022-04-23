@@ -1,10 +1,14 @@
 [Snap Edge ChangeLog](https://github.com/wekan/wekan/blob/edge/CHANGELOG.md)
 
-If you:
+# Testing new WeKan versions
+
+Please:
 - Make backups first, so you are not using your only copy of production data
 - Have time to test
-
-You can try bleeding edge versions of Wekan Snap, that contains cool new features, and could be broken in many ways. Please [report bugs](https://github.com/wekan/wekan-snap/issues) with "Wekan Snap Edge v1.x.x" with correct version number in issue number. Sometimes Snap builds fail, so then there is no package file to upload to Snap store at all, only successfully built are visible at Snap store. Successfully built does not mean that every feature works.
+- Have enough disk space. For example, some update migration could write all attachments from database to some subdirectory of `/var/snap/wekan/common` or `/var/snap/wekan-gantt-gpl/common`.
+- You can try bleeding edge versions of Wekan Snap, that contains cool new features, and could be broken in many ways.
+- Please [report bugs](https://github.com/wekan/wekan-snap/issues) with "Wekan Snap Edge v1.x.x" with correct version number in issue number.
+- Sometimes Snap builds fail, so then there is no package file to upload to Snap store at all, only successfully built are visible at Snap store. Successfully built does not mean that every feature works.
 
 [Changing between WeKan and WeKan Gantt GPL](https://github.com/wekan/wekan/issues/2870#issuecomment-721364824)
 
