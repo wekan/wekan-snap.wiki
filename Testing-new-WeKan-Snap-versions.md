@@ -20,7 +20,7 @@ sudo snap stop wekan-gantt-gpl
 
 ## 2) Create Backup
 
-### 2.1 Backup settings:
+2.1 Backup settings:
 
 ```
 sudo snap get wekan > snap-settings.txt
@@ -30,9 +30,9 @@ or
 sudo snap get wekan-gantt-gpl > snap-settings.txt
 ```
 
-### 2.2 https://github.com/wekan/wekan/wiki/Backup
+2.2 https://github.com/wekan/wekan/wiki/Backup
 
-### 2.3 Copy files to safe place from /var/snap/wekan/common or /var/snap/wekan-gantt-gpl/common . There could be some board attachments etc.
+2.3 Copy files to safe place from /var/snap/wekan/common or /var/snap/wekan-gantt-gpl/common . There could be some board attachments etc.
 
 ## 3) Check what is available at various channels
 
