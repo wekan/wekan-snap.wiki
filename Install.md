@@ -15,6 +15,21 @@ https://snapcraft.io
 - Manjaro
 - Elementary OS
 - [CentOS 7, RHEL7 and newer](https://github.com/wekan/wekan-snap/wiki/CentOS-7)
+- [CentOS 8](https://github.com/wekan/wekan-snap/wiki/CentOS8)
+
+How ROOT_URL is set:
+https://github.com/wekan/wekan/wiki/Settings
+
+Here is how to add users:
+https://github.com/wekan/wekan/wiki/Adding-users
+
+How to switch between WeKan and WeKan Gantt GPL:
+https://github.com/wekan/wekan/issues/2870#issuecomment-721364824
+
+Newest Snap WeKan does not yet have migration to newest MongoDB. Here is how to try newer WeKan test candidate version, and migrate database manually:
+https://github.com/wekan/wekan/issues/4505#issuecomment-1158380746
+
+Below is how to install Snap.
 
 # Install Wekan
 
