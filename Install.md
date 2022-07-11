@@ -14,8 +14,8 @@ https://snapcraft.io
 - Gentoo
 - Manjaro
 - Elementary OS
-- [CentOS 7, RHEL7 and newer](https://github.com/wekan/wekan-snap/wiki/CentOS-7)
-- [CentOS 8](https://github.com/wekan/wekan-snap/wiki/CentOS8)
+- [CentOS 7, RHEL7 and newer](CentOS-7)
+- [CentOS 8](CentOS8)
 
 How ROOT_URL is set:
 https://github.com/wekan/wekan/wiki/Settings
@@ -97,11 +97,11 @@ sudo snap set wekan mail-from='Wekan Boards <support@example.com>'
 
 ## LDAP
 
-See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#ldap)
+See [Supported Settings Keys](Supported-settings-keys#ldap)
 
-## [Matomo Web Analytics integration](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#matomo-web-analytics-integration)
+## [Matomo Web Analytics integration](Supported-settings-keys#matomo-web-analytics-integration)
 
-See [Supported Settings Keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys#matomo-web-analytics-integration)
+See [Supported Settings Keys](Supported-settings-keys#matomo-web-analytics-integration)
 
 ## [Rocket.Chat providing OAuth2 login to Wekan](https://github.com/wekan/wekan/wiki/OAuth2)
 
@@ -182,7 +182,7 @@ $ sudo snap set wekan mongodb-port=27019
 $ sudo snap install wekan
 ```
 
-IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORKS CORRECTLY. More info at [Supported settings keys](https://github.com/wekan/wekan-snap/wiki/Supported-settings-keys).
+IMPORTANT: SETUP [URL SETTINGS](#url-settings) BELOW, SO OPENING CARDS ETC WORKS CORRECTLY. More info at [Supported settings keys](Supported-settings-keys).
 
 **IMPORTANT: Wekan Snap is bleeding edge, so any commits made to the wekan repository are pushed to the snap directly. Decide for yourself if you want to run wekan snap in production**  
 
