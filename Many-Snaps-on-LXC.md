@@ -1,10 +1,10 @@
-# NEW WAY: MultiSnap
+# NEW WAY: Parallel Snap Installs
 
 Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that server is Ubuntu.
 
 1) Install Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
 
-2) Optional: Encrypted VM.
+2) Optional, recommended: Encrypted VM. Idea: Bare Metal Caddy => Proxy to encrypted VM ports => Each customer separate Snap WeKan port. Snap sandbox files at /common, snap code can not access files outside of it's /common directories.
 
 2.1) If your server has additional harddrives, format them:
 
@@ -183,7 +183,7 @@ function websync {
   backup "company4" "27024" "websync"
   backup "wekanteam" "27025" "websync"
   # Backup RocketChat Snap
-  backupchat "chatwekanteam" "27027" "websync"
+  backupchat "chat" "27027" "websync"
   cd ~/websync
   ## backup the backup scripts
   # 7z a $(date -u +wekan-backup-scripts-%Y-%m-%d_%H.%M_UTC.7z) ~/backup
@@ -192,6 +192,77 @@ function websync {
 (websync) >> /home/wekan/backup/backup-log.txt 2>&1
 ```
 
+7. At bare metal server is installed [Caddy2](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config).
+
+Each customer has set in their nameserver to WeKan hosting server IP address:
+```
+A 123.123.123.123  
+```
+After that, when ping wekan.company1.com shows 123.123.123.123 correctly, it's possible to get
+automatic Let's Encrypt SSL/TLS cert with Caddy2.
+
+At encrypted KVM VM type `ip address`, it shows what is KVM VM internal IP address.
+
+Caddy2 proxies with Let's Encrypt TLS HTTPS to encrypted VM HTTP IP address and port where WeKan (Node.js) is running.
+
+
+/etc/caddy/Caddyfile . Examples when in /etc/caddy directory as root: `caddy start`, `caddy stop`, `caddy validate`, `caddy --help`
+```
+(redirect) {
+        @http {
+                protocol http
+        }
+        redir @http https://{host}{uri}
+}
+
+kanban.customer1.com {
+        tls {
+                alpn http/1.1
+        }
+
+        reverse_proxy 192.168.123.23:3024
+}
+
+kanban.customer2.com {
+        tls {
+                alpn http/1.1
+        }
+
+        reverse_proxy 192.168.123.23:3025
+}
+```
+Other non-kanban examples:
+```
+# Static website that uses free CloudFlare TLS certificates
+company.com {
+        tls {
+                load /data/websites/certificates/company
+                alpn http/1.1
+        }
+        root * /data/websites/wekan.team
+        file_server
+}
+
+# RocketChat
+chat.company.com {
+        tls {
+                alpn http/1.1
+        }
+
+        reverse_proxy 192.168.123.23:3000
+}
+
+# Browseable files listing static website
+files.company.com {
+        tls {
+                alpn http/1.1
+        }
+        root * /data/websites/files.company.com
+        file_server browse
+}
+```
+
+***
 
 # OLD WAY: Many Snaps on LXC
 
