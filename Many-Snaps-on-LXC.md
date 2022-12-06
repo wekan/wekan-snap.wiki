@@ -4,7 +4,7 @@ Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that ser
 
 1) Install Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
 
-2) Optional, recommended: Encrypted VM. Idea: Bare Metal Caddy => Proxy to encrypted VM ports => Each customer separate Snap WeKan port. Snap sandbox files at /common, snap code can not access files outside of it's /common directories.
+2) Optional, recommended: Encrypted VM. Idea: Bare Metal Caddy => Proxy to encrypted VM ports => Each customer separate Snap WeKan port. Snap sandbox files at /common, snap code can not access files outside of it's /common directories. Newest WeKan is Snap Candidate. Snap has automatic updates.
 
 2.1) If your server has additional harddrives, format them:
 
