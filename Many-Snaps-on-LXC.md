@@ -77,8 +77,8 @@ It will appear to your laptop virt-manager GUI.
 
 If you have shutdown KVM VM, you can start it from virt-manager, or this way without .iso image:
 ```
-sudo virt-install -r 64000 -n web --boot hd --video=vga --os-type=linux --os-variant=ubuntu16.04 \
---disk /data2/VMs/web.qcow2,device=disk,format=qcow2 \
+sudo virt-install -r 32000 -n web --boot hd --video=vga --os-type=linux --os-variant=ubuntu16.04 \
+--disk /data/VMs/web.qcow2,device=disk,format=qcow2 \
 --vcpus=20 --vnc --noautoconsole
 ```
 
