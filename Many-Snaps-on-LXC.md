@@ -239,7 +239,7 @@ company.com {
                 load /data/websites/certificates/company
                 alpn http/1.1
         }
-        root * /data/websites/wekan.team
+        root * /data/websites/company.com
         file_server
 }
 
