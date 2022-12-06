@@ -120,6 +120,8 @@ sudo snap set wekan_wekanteam root-url='https://boards.wekan.team'
 
 6) Example backup script, that backups MongoDB databases. Although, maybe files directories needed to be added too.
 
+Note: Here customer1 likes to get backup copy of backups, so this copies customer1 backup to separate directory that is synced only to that customer with Syncthing. Via email was asked customer syncthing ID, and added sync.
+
 Set it as executeable:
 ```
 chmod +x backup.sh
