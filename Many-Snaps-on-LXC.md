@@ -1,53 +1,5 @@
 # NEW WAY: Parallel Snap Installs
 
-## Additional info
-
-Everything needs to be in different ports. For example, for node and mongodb:
-```
-sudo snap set wekan_customer1 port='3001'
-sudo snap set wekan_customer1 mongodb-port='27021'
-sudo snap set wekan_customer2 port='3002'
-sudo snap set wekan_customer2 mongodb-port='27022'
-```
-You can check with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) that each database has correct data.
-
-When restoring data, stop that wekan, and restore to that port, when you have subdirectory dump:
-```
-sudo snap stop wekan_customer2.wekan
-mongorestore --drop --port 27022
-sudo snap start wekan_customer2.wekan
-```
-If there is errors, try again without restoring indexes:
-```
-mongorestore --drop --noIndexRestore --port 27022
-```
-To empty database, use [mongodb shell](https://www.mongodb.com/try/download/shell):
-```
-mongosh --port 27022
-show dbs
-use wekan
-db.dropDatabase()
-```
-To see is settings written correctly, use:
-```
-sudo snap get wekan_customer1
-sudo snap get wekan_customer2
-```
-And that at `Caddyfile` each subdomain is proxied to correct port like 3001 etc.
-
-And that if there is snap called wekan, it's not in use:
-```
-sudo snap disable wekan
-```
-or has different port:
-```
-sudo snap get wekan
-sudo snap set wekan port='4001'
-sudo snap set wekan mongodb-port='27041'
-```
-
-## Install
-
 Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that server is Ubuntu.
 
 1) Install Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
@@ -148,22 +100,65 @@ sudo snap set wekan_customer1 caddy-enabled='false'
 5) Add some settings, for example Google login and [AWS SES email sending](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail#example-aws-ses):
 
 ```
-sudo snap set wekan_wekanteam mail-from='Wekan Team Boards <board@wekan.team>'
-sudo snap set wekan_wekanteam mail-url='smtp://username:password@email-smtp.eu-west-1.amazonaws.com:587?tls={ciphers:"SSLv3"}&secureConnection=false'
-sudo snap set wekan_wekanteam mongodb-port='27025'
-sudo snap set wekan_wekanteam oauth2-auth-endpoint='https://accounts.google.com/o/oauth2/v2/auth'
-sudo snap set wekan_wekanteam oauth2-client-id='YOUR-GOOGLE-LOGIN-CLIENT_ID.apps.googleusercontent.com'
-sudo snap set wekan_wekanteam oauth2-secret='YOUR-GOOGLE-LOGIN-SECRET'
-sudo snap set wekan_wekanteam oauth2-email-map='email'
-sudo snap set wekan_wekanteam oauth2-enabled='true'
-sudo snap set wekan_wekanteam oauth2-fullname-map='name'
-sudo snap set wekan_wekanteam oauth2-id-map='sub'
-sudo snap set wekan_wekanteam oauth2-request-permissions='openid https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email'
-sudo snap set wekan_wekanteam oauth2-token-endpoint='https://oauth2.googleapis.com/token'
-sudo snap set wekan_wekanteam oauth2-userinfo-endpoint='https://openidconnect.googleapis.com/v1/userinfo'
-sudo snap set wekan_wekanteam oauth2-username-map='nickname'
-sudo snap set wekan_wekanteam port='3025'
-sudo snap set wekan_wekanteam root-url='https://boards.wekan.team'
+sudo snap set wekan_customer1 mail-from='Wekan Customer1 Support <board@customer1.com>'
+sudo snap set wekan_customer1 mail-url='smtp://username:password@email-smtp.eu-west-1.amazonaws.com:587?tls={ciphers:"SSLv3"}&secureConnection=false'
+sudo snap set wekan_customer1 mongodb-port='27025'
+sudo snap set wekan_customer1 oauth2-auth-endpoint='https://accounts.google.com/o/oauth2/v2/auth'
+sudo snap set wekan_customer1 oauth2-client-id='YOUR-GOOGLE-LOGIN-CLIENT_ID.apps.googleusercontent.com'
+sudo snap set wekan_customer1 oauth2-secret='YOUR-GOOGLE-LOGIN-SECRET'
+sudo snap set wekan_customer1 oauth2-email-map='email'
+sudo snap set wekan_customer1 oauth2-enabled='true'
+sudo snap set wekan_customer1 oauth2-fullname-map='name'
+sudo snap set wekan_customer1 oauth2-id-map='sub'
+sudo snap set wekan_customer1 oauth2-request-permissions='openid https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email'
+sudo snap set wekan_customer1 oauth2-token-endpoint='https://oauth2.googleapis.com/token'
+sudo snap set wekan_customer1 oauth2-userinfo-endpoint='https://openidconnect.googleapis.com/v1/userinfo'
+sudo snap set wekan_customer1 oauth2-username-map='nickname'
+sudo snap set wekan_customer1 port='3025'
+sudo snap set wekan_customer1 root-url='https://wekan.customer1.com'
+```
+Everything needs to be in different ports. For example, for node and mongodb:
+```
+sudo snap set wekan_customer1 port='3001'
+sudo snap set wekan_customer1 mongodb-port='27021'
+sudo snap set wekan_customer2 port='3002'
+sudo snap set wekan_customer2 mongodb-port='27022'
+```
+You can check with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) that each database has correct data.
+
+When restoring data, stop that wekan, and restore to that port, when you have subdirectory dump:
+```
+sudo snap stop wekan_customer2.wekan
+mongorestore --drop --port 27022
+sudo snap start wekan_customer2.wekan
+```
+If there is errors, try again without restoring indexes:
+```
+mongorestore --drop --noIndexRestore --port 27022
+```
+To empty database, use [mongodb shell](https://www.mongodb.com/try/download/shell):
+```
+mongosh --port 27022
+show dbs
+use wekan
+db.dropDatabase()
+```
+To see is settings written correctly, use:
+```
+sudo snap get wekan_customer1
+sudo snap get wekan_customer2
+```
+And that at `Caddyfile` each subdomain is proxied to correct port like 3001 etc.
+
+And that if there is snap called wekan, it's not in use:
+```
+sudo snap disable wekan
+```
+or has different port:
+```
+sudo snap get wekan
+sudo snap set wekan port='4001'
+sudo snap set wekan mongodb-port='27041'
 ```
 
 6) Example backup script, that backups MongoDB databases. Although, maybe files directories needed to be added too.
