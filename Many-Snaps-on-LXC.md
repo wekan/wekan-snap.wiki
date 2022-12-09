@@ -23,7 +23,11 @@ sudo snap get wekan_customer2
 ```
 And that at `Caddyfile` each subdomain is proxied to correct port like 3001 etc.
 
-And that if there is snap called wekan, it's not in use, or has different port:
+And that if there is snap called wekan, it's not in use:
+```
+sudo snap disable wekan
+```
+or has different port:
 ```
 sudo snap get wekan
 sudo snap set wekan port='4001'
