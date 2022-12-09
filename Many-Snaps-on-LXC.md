@@ -7,7 +7,7 @@ Everything needs to be in different ports. For example, for node and mongodb:
 sudo snap set wekan_customer1 port='3001'
 sudo snap set wekan_customer1 mongodb-port='27021'
 sudo snap set wekan_customer2 port='3002'
-sudo snap set wekan_customer1 mongodb-port='27022'
+sudo snap set wekan_customer2 mongodb-port='27022'
 ```
 To empty database, use [mongodb shell](https://www.mongodb.com/try/download/shell):
 ```
