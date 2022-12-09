@@ -110,8 +110,9 @@ For customer1:
 ```
 sudo snap set wekan_customer1 port='5001'
 sudo snap set wekan_customer1 mongodb-port='25001'
-sudo snap set wekan_customer1 mail-from='Wekan Customer1 Support <board@customer1.com>'
+sudo snap set wekan_customer1 root-url='https://wekan.customer1.com'
 sudo snap set wekan_customer1 mail-url='smtp://username:password@email-smtp.eu-west-1.amazonaws.com:587?tls={ciphers:"SSLv3"}&secureConnection=false'
+sudo snap set wekan_customer1 mail-from='Wekan Customer1 Support <board@customer1.com>'
 sudo snap set wekan_customer1 oauth2-auth-endpoint='https://accounts.google.com/o/oauth2/v2/auth'
 sudo snap set wekan_customer1 oauth2-client-id='YOUR-GOOGLE-LOGIN-CLIENT_ID.apps.googleusercontent.com'
 sudo snap set wekan_customer1 oauth2-secret='YOUR-GOOGLE-LOGIN-SECRET'
@@ -123,7 +124,6 @@ sudo snap set wekan_customer1 oauth2-request-permissions='openid https://www.goo
 sudo snap set wekan_customer1 oauth2-token-endpoint='https://oauth2.googleapis.com/token'
 sudo snap set wekan_customer1 oauth2-userinfo-endpoint='https://openidconnect.googleapis.com/v1/userinfo'
 sudo snap set wekan_customer1 oauth2-username-map='nickname'
-sudo snap set wekan_customer1 root-url='https://wekan.customer1.com'
 ```
 You can check with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) that each database has correct data.
 
