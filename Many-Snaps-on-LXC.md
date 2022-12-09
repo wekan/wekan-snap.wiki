@@ -101,15 +101,15 @@ sudo snap set wekan_customer1 caddy-enabled='false'
 
 Everything needs to be in different ports. For example, for node and mongodb:
 ```
-sudo snap set wekan_customer1 port='3001'
-sudo snap set wekan_customer1 mongodb-port='27021'
-sudo snap set wekan_customer2 port='3002'
-sudo snap set wekan_customer2 mongodb-port='27022'
+sudo snap set wekan_customer1 port='5001'
+sudo snap set wekan_customer1 mongodb-port='25001'
+sudo snap set wekan_customer2 port='5002'
+sudo snap set wekan_customer2 mongodb-port='25002'
 ```
 For customer1:
 ```
-sudo snap set wekan_customer1 port='3025'
-sudo snap set wekan_customer1 mongodb-port='27025'
+sudo snap set wekan_customer1 port='5001'
+sudo snap set wekan_customer1 mongodb-port='25001'
 sudo snap set wekan_customer1 mail-from='Wekan Customer1 Support <board@customer1.com>'
 sudo snap set wekan_customer1 mail-url='smtp://username:password@email-smtp.eu-west-1.amazonaws.com:587?tls={ciphers:"SSLv3"}&secureConnection=false'
 sudo snap set wekan_customer1 oauth2-auth-endpoint='https://accounts.google.com/o/oauth2/v2/auth'
@@ -130,16 +130,16 @@ You can check with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#usi
 When restoring data, stop that wekan, and restore to that port, when you have subdirectory dump:
 ```
 sudo snap stop wekan_customer2.wekan
-mongorestore --drop --port 27022
+mongorestore --drop --port 25002
 sudo snap start wekan_customer2.wekan
 ```
 If there is errors, try again without restoring indexes:
 ```
-mongorestore --drop --noIndexRestore --port 27022
+mongorestore --drop --noIndexRestore --port 25002
 ```
 To empty database, use [mongodb shell](https://www.mongodb.com/try/download/shell):
 ```
-mongosh --port 27022
+mongosh --port 25002
 show dbs
 use wekan
 db.dropDatabase()
@@ -158,8 +158,8 @@ sudo snap disable wekan
 or has different port:
 ```
 sudo snap get wekan
-sudo snap set wekan port='4001'
-sudo snap set wekan mongodb-port='27041'
+sudo snap set wekan port='6001'
+sudo snap set wekan mongodb-port='28001'
 ```
 
 6) Example backup script, that backups MongoDB databases. Although, maybe files directories needed to be added too.
@@ -220,12 +220,12 @@ function backupchat {
 
 function websync {
   # Backup WeKan Kanban Snaps to different Syncthing sync directories
-  backup "customer1" "27022" "backup-wekan-customer1"
-  backup "customer1" "27022" "websync"
-  backup "customer2" "27021" "websync"
-  backup "customer3" "27023" "websync"
-  backup "customer4" "27024" "websync"
-  backup "customer5" "27025" "websync"
+  backup "customer1" "25001" "backup-wekan-customer1"
+  backup "customer1" "25001" "websync"
+  backup "customer2" "25002" "websync"
+  backup "customer3" "25003" "websync"
+  backup "customer4" "25004" "websync"
+  backup "customer5" "25005" "websync"
   # Backup RocketChat Snap
   backupchat "chat" "27027" "websync"
   cd ~/websync
@@ -264,7 +264,7 @@ kanban.customer1.com {
                 alpn http/1.1
         }
 
-        reverse_proxy 192.168.123.23:3024
+        reverse_proxy 192.168.123.23:5001
 }
 
 kanban.customer2.com {
@@ -272,7 +272,7 @@ kanban.customer2.com {
                 alpn http/1.1
         }
 
-        reverse_proxy 192.168.123.23:3025
+        reverse_proxy 192.168.123.23:5002
 }
 ```
 Other non-kanban examples:
