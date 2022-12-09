@@ -9,6 +9,8 @@ sudo snap set wekan_customer1 mongodb-port='27021'
 sudo snap set wekan_customer2 port='3002'
 sudo snap set wekan_customer2 mongodb-port='27022'
 ```
+You can check with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) that each database has correct data.
+
 When restoring data, stop that wekan, and restore to that port, when you have subdirectory dump:
 ```
 sudo snap stop wekan_customer2.wekan
