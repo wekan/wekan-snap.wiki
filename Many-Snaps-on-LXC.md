@@ -96,6 +96,23 @@ sudo snap install wekan wekan_customer1 --channel=latest/candidate
 sudo snap disable wekan
 sudo snap set wekan_customer1 caddy-enabled='false'
 ```
+Check that each WeKan uses candidate:
+```
+sudo snap list
+```
+If not, change to candidate:
+```
+sudo snap refresh wekan_customer1 --channel=latest/candidate
+```
+If it complains about old database version (was at stable), stop it, move old files somewhere safe, and start again.
+WARNING: this deletes 
+```
+sudo su
+mkdir old_customer1_common
+snap stop wekan_customer1
+mv /var/snap/wekan_customer1/common/* old_customer1_common/
+snap start wekan_customer1
+```
 
 5) Add some settings, for example Google login and [AWS SES email sending](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail#example-aws-ses):
 
