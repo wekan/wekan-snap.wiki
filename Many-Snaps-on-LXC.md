@@ -9,6 +9,15 @@ sudo snap set wekan_customer1 mongodb-port='27021'
 sudo snap set wekan_customer2 port='3002'
 sudo snap set wekan_customer2 mongodb-port='27022'
 ```
+When restoring data, stop that wekan, and restore to that port, when you have subdirectory dump:
+```
+sudo snap stop wekan_customer2.wekan
+mongorestore --drop --port 27022
+```
+If there is errors, try again without restoring indexes:
+```
+mongorestore --drop --noIndexRestore --port 27022
+```
 To empty database, use [mongodb shell](https://www.mongodb.com/try/download/shell):
 ```
 mongosh --port 27022
