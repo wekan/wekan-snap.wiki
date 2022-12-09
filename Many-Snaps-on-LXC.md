@@ -9,7 +9,7 @@ sudo snap set wekan_customer1 mongodb-port='27021'
 sudo snap set wekan_customer2 port='3002'
 sudo snap set wekan_customer1 mongodb-port='27022'
 ```
-To empty database, use mongodb shell:
+To empty database, use [mongodb shell](https://www.mongodb.com/try/download/shell):
 ```
 mongosh --port 27022
 show dbs
@@ -169,7 +169,7 @@ cd backup
 ./backup.sh
 ```
 
-Here is backup.sh:
+Here is backup.sh, using [mongodb tools](https://www.mongodb.com/try/download/database-tools) for mongodump/mongorestore etc:
 ```
 #!/bin/bash
 
