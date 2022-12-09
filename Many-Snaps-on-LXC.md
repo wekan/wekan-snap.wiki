@@ -13,6 +13,7 @@ When restoring data, stop that wekan, and restore to that port, when you have su
 ```
 sudo snap stop wekan_customer2.wekan
 mongorestore --drop --port 27022
+sudo snap start wekan_customer2.wekan
 ```
 If there is errors, try again without restoring indexes:
 ```
