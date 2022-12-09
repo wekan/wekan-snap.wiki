@@ -99,7 +99,7 @@ sudo snap set wekan_customer1 caddy-enabled='false'
 
 5) Add some settings, for example Google login and [AWS SES email sending](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail#example-aws-ses):
 
-Everything needs to be in different ports. For example, for node and mongodb:
+For each customer, node and mongodb needs to be in different ports:
 ```
 sudo snap set wekan_customer1 port='5001'
 sudo snap set wekan_customer1 mongodb-port='25001'
