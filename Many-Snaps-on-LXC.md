@@ -1,5 +1,37 @@
 # NEW WAY: Parallel Snap Installs
 
+## Additional info
+
+Everything needs to be in different ports. For example, for node and mongodb:
+```
+sudo snap set wekan_customer1 port='3001'
+sudo snap set wekan_customer1 mongodb-port='27021'
+sudo snap set wekan_customer2 port='3002'
+sudo snap set wekan_customer1 mongodb-port='27022'
+```
+To empty database, use mongodb shell:
+```
+mongosh --port 27022
+show dbs
+use wekan
+db.dropDatabase()
+```
+To see is settings written correctly, use:
+```
+sudo snap get wekan_customer1
+sudo snap get wekan_customer2
+```
+And that at `Caddyfile` each subdomain is proxied to correct port like 3001 etc.
+
+And that if there is snap called wekan, it's not in use, or has different port:
+```
+sudo snap get wekan
+sudo snap set wekan port='4001'
+sudo snap set wekan mongodb-port='27041'
+```
+
+## Install
+
 Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that server is Ubuntu.
 
 1) Install Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
