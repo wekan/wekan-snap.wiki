@@ -215,16 +215,16 @@ function backupchat {
 }
 
 # Syntax:
-# backup companyname port backupdir
+# backup customername port backupdir
 
 function websync {
   # Backup WeKan Kanban Snaps to different Syncthing sync directories
-  backup "company1" "27022" "backup-wekan-company1"
-  backup "company1" "27022" "websync"
-  backup "company2" "27021" "websync"
-  backup "company3" "27023" "websync"
-  backup "company4" "27024" "websync"
-  backup "wekanteam" "27025" "websync"
+  backup "customer1" "27022" "backup-wekan-customer1"
+  backup "customer1" "27022" "websync"
+  backup "customer2" "27021" "websync"
+  backup "customer3" "27023" "websync"
+  backup "customer4" "27024" "websync"
+  backup "customer5" "27025" "websync"
   # Backup RocketChat Snap
   backupchat "chat" "27027" "websync"
   cd ~/websync
