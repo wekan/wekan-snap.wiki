@@ -3,6 +3,8 @@ If you are in a hurry to update Snap from WeKan Stable to newest WeKan Candidate
 
 ## From WeKan Stable to Candidate
 
+### Preparation
+
 1. Problems usually are only, are attachments visible or not. You could use [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) to save attachments to files, and export JSON to textfiles, before trying to update. There could also be files at `/var/snap/wekan/common/files` or other subdirectories.
 
 2. ssh to your server
@@ -10,7 +12,6 @@ If you are in a hurry to update Snap from WeKan Stable to newest WeKan Candidate
 ssh wekanserver
 ```
 3. Save snap settings and set it as executeable
-
 ```
 sudo snap get wekan > snap-settings.sh
 
@@ -25,11 +26,19 @@ At nano, Save: Ctrl-o Enter
 
 At nano. Exit: Ctrl-x
 
-5. Stop wekan app
+5. Download newest MongoDB tools that will work with MongoDB 5.x, but do not install it yet:
+
+https://www.mongodb.com/try/download/database-tools
+
+For example [mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb](https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2204-arm64-100.6.1.deb)
+
+### Upgrade
+
+6. Stop wekan app
 ```
 sudo snap stop wekan.wekan
 ```
-6. Use WeKan Stable Snap mongodump version for dumping database
+7. Use WeKan Stable Snap mongodump version for dumping database
 ```
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/snap/wekan/current/lib/x86_64-linux-gnu
 
@@ -37,7 +46,7 @@ export PATH="$PATH:/snap/wekan/current/bin"
 
 mongodump --port 27019
 ```
-7. Move common directory contents. There are raw database files and maybe some attachments.
+8. Move common directory contents. There are raw database files and maybe some attachments.
 ```
 sudo snap stop wekan
 
@@ -47,12 +56,19 @@ sudo mv /var/snap/wekan/common/* common/
 
 sudo rm -rf /var/snap/wekan/common/*
 ```
-8. Change from 
-
+9. Change from Stable to Candidate
 ```
-sudo snap refresh
-
+sudo snap refresh wekan --channel=latest/candidate
 ```
+10. Exit ssh and connect again, to not use old mongodump version anymore
+```
+exit
+
+ssh wekanserver
+```
+11. Install mongodb tools
+
+
 
 ## From WeKan Gantt GPL to WeKan Candidate
 
