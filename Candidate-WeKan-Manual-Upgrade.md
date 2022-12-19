@@ -66,8 +66,20 @@ exit
 
 ssh wekanserver
 ```
-11. Install mongodb tools
+11. Install mongodb tools:
+```
+sudo dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb
 
+sudo apt -f install
+```
+12. Restore
+```
+sudo snap stop wekan
+
+sudo snap start wekan.mongodb
+
+mongorestore --drop --port 27019
+```
 
 
 ## From WeKan Gantt GPL to WeKan Candidate
