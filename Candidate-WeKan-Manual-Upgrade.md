@@ -5,7 +5,19 @@ If you are in a hurry to update Snap from WeKan Stable to newest WeKan Candidate
 
 ### Preparation
 
+Required time: If your database size is 500 GB, maybe 4 to 8 hours, or more.
+
 1. Please read through all these below steps before starting.
+
+2. Check your database size, and do you have enough disk space for upgrade:
+```
+sudo du -sh /var/snap/wekan/common
+
+df -h
+```
+For example, if your database size is 500 GB, and disk is nearly full, you need to stop WeKan and move to bigger disk.
+
+Some external disk related steps are at https://github.com/wekan/wekan/wiki/Repair-MongoDB
 
 2. Problems usually are only, are attachments visible or not. Upgrade steps do not delete any files, if commands below are written correctly.
 
@@ -105,6 +117,22 @@ sudo snap start wekan
 16. Test are WeKan attachments visible
 
 17. If you are using WeKan Snap Caddy1, if it does not work, change to Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
+
+## Oops it did not work. From WeKan Candidate back to Stable
+
+```
+sudo snap stop wekan
+
+sudo rm -rf /var/snap/wekan/common/*
+
+sudo snap refresh wekan --channel=latest/stable
+
+sudo snap stop wekan
+
+sudo rm -rf /var/snap/wekan/common/*
+
+sudo mv common/* /var/snap/wekan/common/
+```
 
 
 ## From WeKan Gantt GPL to WeKan Candidate
