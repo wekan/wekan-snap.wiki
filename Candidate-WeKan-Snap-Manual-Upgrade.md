@@ -2,6 +2,8 @@ Required time: If your database size is 500 GB, maybe 4 to 8 hours, or more. So 
 
 Warning: If you don't have enough disk space, you could get data loss.
 
+Warning2: When starting WeKan Candidate, it could temporarily save all attachments to `/var/snap/wekan/common/files/` or other directory below `common`. That's why xet7 is working on trying to create separate migration app that moves attachments to S3, and that WeKan could upload to S3.
+
 If you are have time to try tro update Snap from WeKan Stable to newest WeKan Candidate, to see does update work or not.
 
 If you have problems, add comment to issue https://github.com/wekan/wekan/issues/4780
