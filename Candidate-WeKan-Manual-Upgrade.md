@@ -19,7 +19,7 @@ For example, if your database size is 500 GB, and disk is nearly full, you need 
 
 Some external disk related steps are at https://github.com/wekan/wekan/wiki/Repair-MongoDB
 
-2. Problems usually are only, are attachments visible or not. Upgrade steps do not delete any files, if commands below are written correctly.
+3. Problems usually are only, are attachments visible or not. Upgrade steps do not delete any files, if commands below are written correctly.
 
 Optional steps:
 
@@ -27,17 +27,17 @@ a) Optionally, you could use [nosqlbooster](https://github.com/wekan/wekan/wiki/
 
 b) Optinally, you can also save [all database content to JSON](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file#11b-dump-database-to-json-text-files), but if your database is about 500 GB then it could be too much disk space required, because attachments are at base64 encoded text in JSON files. It's better ot save attachments with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database).
 
-3. ssh to your server
+4. ssh to your server
 ```
 ssh wekanserver
 ```
-4. Save snap settings and set it as executeable
+5. Save snap settings and set it as executeable
 ```
 sudo snap get wekan > snap-settings.sh
 
 chmod +x snap-settings.sh
 ```
-5. Edit `snap-settings.sh` to look like this, with nano or similar:
+6. Edit `snap-settings.sh` to look like this, with nano or similar:
 ```
 sudo snap set wekan root-url='https://wekan.example.com'
 sudo snap set wekan port='80'
@@ -46,7 +46,7 @@ At nano, Save: Ctrl-o Enter
 
 At nano. Exit: Ctrl-x
 
-6. Download newest MongoDB tools that will work with MongoDB 5.x, but do not install it yet:
+7. Download newest MongoDB tools that will work with MongoDB 5.x, but do not install it yet:
 
 https://www.mongodb.com/try/download/database-tools
 
@@ -54,11 +54,11 @@ For example [mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb](https://fastd
 
 ### Upgrade
 
-7. Stop wekan app
+8. Stop wekan app
 ```
 sudo snap stop wekan.wekan
 ```
-8. Use WeKan Stable Snap mongodump version for dumping database
+9. Use WeKan Stable Snap mongodump version for dumping database
 ```
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/snap/wekan/current/lib/x86_64-linux-gnu
 
@@ -66,7 +66,7 @@ export PATH="$PATH:/snap/wekan/current/bin"
 
 mongodump --port 27019
 ```
-9. Move common directory contents. There are raw database files and maybe some attachments.
+10. Move common directory contents. There are raw database files and maybe some attachments.
 ```
 sudo snap stop wekan
 
@@ -76,23 +76,23 @@ sudo mv /var/snap/wekan/common/* common/
 
 sudo rm -rf /var/snap/wekan/common/*
 ```
-10. Change from Stable to Candidate
+11. Change from Stable to Candidate
 ```
 sudo snap refresh wekan --channel=latest/candidate
 ```
-11. Exit ssh and connect again, to not use old mongodump version anymore
+12. Exit ssh and connect again, to not use old mongodump version anymore
 ```
 exit
 
 ssh wekanserver
 ```
-12. Install mongodb tools (from step 5 above):
+13. Install mongodb tools (from step 5 above):
 ```
 sudo dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb
 
 sudo apt -f install
 ```
-13. Restore
+14. Restore
 ```
 sudo snap stop wekan
 
@@ -104,19 +104,19 @@ If there is errors about indexes, try without indexes:
 ```
 mongorestore --drop --port 27019 --noIndexRestore
 ```
-14. Add back settings
+15. Add back settings
 ```
 sudo cp common/Caddyfile /var/snap/wekan/common/
 
 ./snap-settings.sh
 ```
-15. Start WeKan
+16. Start WeKan
 ```
 sudo snap start wekan
 ```
-16. Test are WeKan attachments visible
+17. Test are WeKan attachments visible
 
-17. If you are using WeKan Snap Caddy1, if it does not work, change to Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
+18. If you are using WeKan Snap Caddy1, if it does not work, change to Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
 
 ## Oops it did not work. From WeKan Candidate back to Stable
 
@@ -133,7 +133,6 @@ sudo rm -rf /var/snap/wekan/common/*
 
 sudo mv common/* /var/snap/wekan/common/
 ```
-
 
 ## From WeKan Gantt GPL to WeKan Candidate
 
