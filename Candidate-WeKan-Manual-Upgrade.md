@@ -1,13 +1,12 @@
 If you are in a hurry to update Snap from WeKan Stable to newest WeKan Candidate, to see does update work or not.
 
-
 ## From WeKan Stable to Candidate
 
 ### Preparation
 
 Required time: If your database size is 500 GB, maybe 4 to 8 hours, or more.
 
-1. Please read through all these below steps before starting.
+1. Please read through all these below steps before starting, if possible. If you have problems, add issue to https://github.com/wekan/wekan/issues
 
 2. Check your database size, and do you have enough disk space for upgrade:
 ```
@@ -15,7 +14,7 @@ sudo du -sh /var/snap/wekan/common
 
 df -h
 ```
-For example, if your database size is 500 GB, and disk is nearly full, you need to stop WeKan and move to bigger disk.
+For example, if your database size is 500 GB, and disk is nearly full, you need to stop WeKan and move to bigger disk. If disk gets full, there is possibility to MongoDB database corruption. Making mongodump could maybe take 2x of current size, or more.
 
 Some external disk related steps are at https://github.com/wekan/wekan/wiki/Repair-MongoDB
 
@@ -133,6 +132,8 @@ sudo rm -rf /var/snap/wekan/common/*
 
 sudo mv common/* /var/snap/wekan/common/
 ```
+
+If you have problems, add issue to https://github.com/wekan/wekan/issues
 
 ## From WeKan Gantt GPL to WeKan Candidate
 
