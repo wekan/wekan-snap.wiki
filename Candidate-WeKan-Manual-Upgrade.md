@@ -1,12 +1,14 @@
 If you are in a hurry to update Snap from WeKan Stable to newest WeKan Candidate, to see does update work or not.
 
+If you have problems, add issue to https://github.com/wekan/wekan/issues
+
 ## From WeKan Stable to Candidate
 
 ### Preparation
 
 Required time: If your database size is 500 GB, maybe 4 to 8 hours, or more.
 
-1. Please read through all these below steps before starting, if possible. If you have problems, add issue to https://github.com/wekan/wekan/issues
+1. Please read through all these below steps before starting, if possible.
 
 2. Check your database size, and do you have enough disk space for upgrade:
 ```
