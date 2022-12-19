@@ -4,7 +4,7 @@ Warning: If you don't have enough disk space, you could get data loss.
 
 If you are have time to try tro update Snap from WeKan Stable to newest WeKan Candidate, to see does update work or not.
 
-If you have problems, add issue to https://github.com/wekan/wekan/issues
+If you have problems, add comment to issue https://github.com/wekan/wekan/issues/4780
 
 ## From WeKan Stable to Candidate
 
@@ -141,7 +141,7 @@ sudo snap start wekan
 ./snap-settings.sh
 ```
 
-If you have problems, add issue to https://github.com/wekan/wekan/issues
+If you have problems, add comment to issue https://github.com/wekan/wekan/issues/4780
 
 ## From WeKan Gantt GPL to WeKan Candidate
 
