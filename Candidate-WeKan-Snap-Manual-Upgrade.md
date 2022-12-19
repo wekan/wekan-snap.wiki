@@ -135,6 +135,10 @@ sudo snap stop wekan
 sudo rm -rf /var/snap/wekan/common/*
 
 sudo mv common/* /var/snap/wekan/common/
+
+sudo snap start wekan
+
+./snap-settings.sh
 ```
 
 If you have problems, add issue to https://github.com/wekan/wekan/issues
