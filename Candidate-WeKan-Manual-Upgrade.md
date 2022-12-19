@@ -5,7 +5,13 @@ If you are in a hurry to update Snap from WeKan Stable to newest WeKan Candidate
 
 ### Preparation
 
-1. Problems usually are only, are attachments visible or not. You could use [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) to save attachments to files, and export JSON to textfiles, before trying to update. There could also be files at `/var/snap/wekan/common/files` or other subdirectories.
+1. Problems usually are only, are attachments visible or not. Upgrade steps do not delete any files, if commands below are written correctly.
+
+Optional steps:
+
+a) Optionally, you could use [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database) to save attachments to files, and export JSON to textfiles, before trying to update. There could also be files at `/var/snap/wekan/common/files` or other subdirectories. When saving attachments, note that there could be many files with same filename.
+
+b) Optinally, you can also save [all database content to JSON](https://github.com/wekan/wekan/wiki/Export-from-Wekan-Sandstorm-grain-.zip-file#11b-dump-database-to-json-text-files), but if your database is about 500 GB then it could be too much disk space required, because attachments are at base64 encoded text in JSON files. It's better ot save attachments with [nosqlbooster](https://github.com/wekan/wekan/wiki/Backup#using-nosqlbooster-closed-source-mongodb-gui-with-wekan-snap-to-edit-mongodb-database).
 
 2. ssh to your server
 ```
@@ -66,7 +72,7 @@ exit
 
 ssh wekanserver
 ```
-11. Install mongodb tools:
+11. Install mongodb tools (from step 5 above):
 ```
 sudo dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb
 
@@ -80,7 +86,11 @@ sudo snap start wekan.mongodb
 
 mongorestore --drop --port 27019
 ```
-
+If there is errors about indexes, try without indexes:
+```
+mongorestore --drop --port 27019 --noIndexRestore
+```
+13. Add back settings
 
 ## From WeKan Gantt GPL to WeKan Candidate
 
