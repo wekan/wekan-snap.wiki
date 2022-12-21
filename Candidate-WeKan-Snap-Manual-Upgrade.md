@@ -155,12 +155,36 @@ exit
 
 ssh wekanserver
 ```
-#### 14. Install mongodb tools (from step 5 above):
+#### 14. Install mongodb tools for your distro version (from step 7 above):
 ```
 sudo dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb
-
-sudo apt -f install
 ```
+If there is any errors, please copy all text from install process to comment to issue https://github.com/wekan/wekan/issues/4780
+
+When installing some package, if some dependendencies are missing, they can usually be installed with some of these commands, and installing continued with::
+```
+sudo apt-get -f install
+
+sudo dpkg --configure -a
+```
+If you get this kind of error, it means you have existing version of MongoDB Tools still installed, you should remove all those like at step 7 above:
+```
+Unpacking mongodb-database-tools (100.6.1) ...
+dpkg: error processing archive mongodb-database-tools-ubuntu2004-x86_64-100.6.1.deb (--install):
+ trying to overwrite '/usr/bin/bsondump', which is also in package mongo-tools 3.6.3-0ubuntu1
+```
+Sure there are options to force install this, for example this way, but not recommended:
+```
+sudo rm /usr/bin/bsondump
+
+sudo dpkg -i ...
+```
+Or other not recommended way, forcing overwrite:
+```
+sudo dpkg -i --force-overwrite mongodb-database-tools-ubuntu2004-x86_64-100.6.1.deb
+```
+But better would be to use that step 7 above to remove all old mongodb packages and repo, and then install MongoDB tools.
+
 #### 15. Restore
 ```
 sudo snap stop wekan
