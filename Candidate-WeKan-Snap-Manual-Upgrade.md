@@ -42,7 +42,7 @@ sudo snap get wekan > snap-settings.sh
 
 chmod +x snap-settings.sh
 ```
-#### 6. Edit `snap-settings.sh` to look like this, with nano or similar:
+#### 6. Edit `snap-settings.sh` to look like this, with nano or similar
 ```
 sudo snap set wekan root-url='https://wekan.example.com'
 sudo snap set wekan port='80'
