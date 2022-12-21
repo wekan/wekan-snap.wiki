@@ -51,7 +51,7 @@ At nano, Save: Ctrl-o Enter
 
 At nano. Exit: Ctrl-x
 
-#### 7. Download newest MongoDB tools for your distro version that will work with MongoDB 5.x, but do not install it yet:
+#### 7. Download newest MongoDB tools for your distro version that will work with MongoDB 5.x, but do not install it yet
 
 https://www.mongodb.com/try/download/database-tools
 
