@@ -155,7 +155,7 @@ exit
 
 ssh wekanserver
 ```
-#### 14. Install mongodb tools for your distro version (from step 7 above):
+#### 14. Install mongodb tools for your distro version (from [step 7](#7-download-newest-mongodb-tools-for-your-distro-version-that-will-work-with-mongodb-5x-but-do-not-install-it-yet) above):
 ```
 sudo dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb
 ```
@@ -183,7 +183,7 @@ Or other not recommended way, forcing overwrite:
 ```
 sudo dpkg -i --force-overwrite mongodb-database-tools-ubuntu2004-x86_64-100.6.1.deb
 ```
-But better would be to use that step 7 above to remove all old mongodb packages and repo, and then install MongoDB tools.
+But better would be to use that [step 7](#7-download-newest-mongodb-tools-for-your-distro-version-that-will-work-with-mongodb-5x-but-do-not-install-it-yet) above to remove all old mongodb packages and repo, and then install MongoDB tools.
 
 #### 15. Restore
 ```
