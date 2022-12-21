@@ -70,10 +70,15 @@ sudo du -sh /var/lib/mongodb
 Try to connect to it, and see if there is anything? In this example, we list what is in wekan database, if it exists:
 ```
 mongo
+
 show dbs
+
 use wekan
+
 show collections
+
 db.users.count()
+
 db.users.find()
 ```
 Also look is there `mongodb.list` packages repo?
