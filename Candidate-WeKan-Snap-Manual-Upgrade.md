@@ -57,7 +57,7 @@ https://www.mongodb.com/try/download/database-tools
 
 For example, for Ubuntu 22.04, [mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb](https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2204-arm64-100.6.1.deb)
 
-#### 8. Remove old versions of MongoDB tools etc, if you have those.
+#### 8. Remove old versions of MongoDB tools etc, if you have those
 
 List them:
 ```
