@@ -226,6 +226,29 @@ sudo snap start wekan
 
 #### 19. If you are using WeKan Snap Caddy1, if it does not work, change to Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
 
+#### 20. Backup and cleanup
+
+Create archive of old files, and transer it to your local laptop, save somewhere safe:
+```
+ssh wekanserver
+
+sudo su
+
+7z a old-wekan.7z snap-settings.sh common dump
+
+exit
+
+scp wekanserver:/root/old-wekan.7z .
+```
+And then delete old files from server. Do not delete `snap-settings.sh`.
+```
+ssh wekanserver
+
+rm -rf common dump
+```
+Also, keep [Daily Backups](https://github.com/wekan/wekan/wiki/Backup)
+
+
 ## Oops it did not work. From WeKan Candidate back to Stable
 
 ```
