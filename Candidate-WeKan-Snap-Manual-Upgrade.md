@@ -51,19 +51,59 @@ At nano, Save: Ctrl-o Enter
 
 At nano. Exit: Ctrl-x
 
-7. Download newest MongoDB tools that will work with MongoDB 5.x, but do not install it yet:
+7. Download newest MongoDB tools for your distro version that will work with MongoDB 5.x, but do not install it yet:
 
 https://www.mongodb.com/try/download/database-tools
 
-For example [mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb](https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2204-arm64-100.6.1.deb)
+For example, for Ubuntu 22.04, [mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb](https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2204-arm64-100.6.1.deb)
+
+8. Remove old versions of MongoDB tools etc, if you have those.
+
+List them:
+```
+dpkg -l | grep mongo
+```
+If that shows that you have old mongodb server also, check do you really use it, what is the size of database server files?
+```
+sudo du -sh /var/lib/mongodb
+```
+Try to connect to it, and see if there is anything? In this example, we list what is in wekan database, if it exists:
+```
+mongo
+show dbs
+use wekan
+show collections
+db.users.count()
+db.users.find()
+```
+Also look is there `mongodb.list` packages repo?
+```
+sudo ls /etc/apt/sources.list.d/
+```
+If you have all of mongodb-org, try to remove all of them, with all related files:
+```
+sudo apt-get --purge remove mongo*
+```
+Delete mongodb repo:
+```
+sudo ls /etc/apt/sources.list.d/mongo*
+
+sudo apt update
+
+sudo apt clean
+
+sudo apt -y autoclean
+
+sudo apt -y autoremove
+```
 
 ### Upgrade
 
-8. Stop wekan app
+9. Stop wekan app
 ```
 sudo snap stop wekan.wekan
 ```
-9. Use WeKan Stable Snap mongodump version for dumping database
+10. Use WeKan Stable Snap mongodump version for dumping database
 ```
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/snap/wekan/current/lib/x86_64-linux-gnu
 
@@ -71,7 +111,7 @@ export PATH="$PATH:/snap/wekan/current/bin"
 
 mongodump --port 27019
 ```
-10. Move common directory contents. There are raw database files and maybe some attachments.
+11. Move common directory contents. There are raw database files and maybe some attachments.
 ```
 sudo snap stop wekan
 
@@ -81,23 +121,23 @@ sudo mv /var/snap/wekan/common/* common/
 
 sudo rm -rf /var/snap/wekan/common/*
 ```
-11. Change from Stable to Candidate
+12. Change from Stable to Candidate
 ```
 sudo snap refresh wekan --channel=latest/candidate
 ```
-12. Exit ssh and connect again, to not use old mongodump version anymore
+13. Exit ssh and connect again, to not use old mongodump version anymore
 ```
 exit
 
 ssh wekanserver
 ```
-13. Install mongodb tools (from step 5 above):
+14. Install mongodb tools (from step 5 above):
 ```
 sudo dpkg -i mongodb-database-tools-ubuntu2204-x86_64-100.6.1.deb
 
 sudo apt -f install
 ```
-14. Restore
+15. Restore
 ```
 sudo snap stop wekan
 
@@ -109,19 +149,19 @@ If there is errors about indexes, try without indexes:
 ```
 mongorestore --drop --port 27019 --noIndexRestore
 ```
-15. Add back settings
+16. Add back settings
 ```
 sudo cp common/Caddyfile /var/snap/wekan/common/
 
 ./snap-settings.sh
 ```
-16. Start WeKan
+17. Start WeKan
 ```
 sudo snap start wekan
 ```
-17. Test are WeKan attachments visible
+18. Test are WeKan attachments visible
 
-18. If you are using WeKan Snap Caddy1, if it does not work, change to Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
+19. If you are using WeKan Snap Caddy1, if it does not work, change to Caddy2 https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config
 
 ## Oops it did not work. From WeKan Candidate back to Stable
 
@@ -150,6 +190,3 @@ If you have problems, add comment to issue https://github.com/wekan/wekan/issues
 - This is discontinued, Gantt features will be later added to WeKan MIT version.
 - Gantt version files are instead at `/var/snap/wekan-gantt-gpl/`
 - Gantt snap name is wekan-gantt-gpl
-
-
-
