@@ -198,8 +198,13 @@ If there is errors about indexes, try without indexes:
 mongorestore --drop --port 27019 --noIndexRestore
 ```
 #### 16. Add back settings
+
+If you use Caddy1, and have any domain settings in your `common/Caddyfile`, copy it back:
 ```
 sudo cp common/Caddyfile /var/snap/wekan/common/
+```
+
+
 
 ./snap-settings.sh
 ```
