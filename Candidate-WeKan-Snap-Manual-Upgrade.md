@@ -67,7 +67,26 @@ If that shows that you have old mongodb server also, check do you really use it,
 ```
 sudo du -sh /var/lib/mongodb
 ```
-Try to connect to it, and see if there is anything? In this example, we list what is in wekan database, if it exists:
+Do you have these files, or similar, that show where else mongodb raw database directory could be?
+```
+/etc/mongod.conf
+/etc/mongod/mongod.conf
+```
+Try to connect to it, and see if there is anything?
+```
+mongo
+```
+If it does not connect, maybe start MongoDB database, for example some of these commands:
+```
+sudo systemctl enable mongod
+sudo systemctl start mongod
+
+sudo systemctl enable mongodb
+sudo systemctl start mongod
+
+sudo /etc/init.d/mongod start
+```
+Try then again connect, and view what is there. In this example, if there is wekan database listed with `show dbs`:
 ```
 mongo
 
