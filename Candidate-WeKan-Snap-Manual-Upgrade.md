@@ -203,10 +203,13 @@ If you use Caddy1, and have any domain settings in your `common/Caddyfile`, copy
 ```
 sudo cp common/Caddyfile /var/snap/wekan/common/
 ```
-
-
-
+At [step 6](#6-edit-snap-settingssh-to-look-like-this-with-nano-or-similar) above, you did create script that adds back snap settings. Run it to restore those settings:
+```
 ./snap-settings.sh
+```
+You could also copy that file to common directory, if you like, or just keep it in your current directory:
+```
+sudo cp snap-settings.sh /var/snap/wekan/common/
 ```
 #### 17. Start WeKan
 ```
