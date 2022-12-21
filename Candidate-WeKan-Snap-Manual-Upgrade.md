@@ -199,10 +199,17 @@ mongorestore --drop --port 27019 --noIndexRestore
 ```
 #### 16. Add back settings
 
+Recommended is to use [Caddy 2](https://github.com/wekan/wekan/wiki/Caddy-Webserver-Config) instead of Caddy1 that is included in WeKan Snap currently at 2022-12-21. Caddy 2 maybe will be included to WeKan Snap later.
+
+See if in your `snap-settings.sh` is this kind of command, are you using Caddy1 ?
+```
+sudo snap set wekan caddy-enabled='true'
+```
 If you use Caddy1, and have any domain settings in your `common/Caddyfile`, copy it back:
 ```
 sudo cp common/Caddyfile /var/snap/wekan/common/
 ```
+
 At [step 6](#6-edit-snap-settingssh-to-look-like-this-with-nano-or-similar) above, you did create script that adds back snap settings. Run it to restore those settings:
 ```
 ./snap-settings.sh
