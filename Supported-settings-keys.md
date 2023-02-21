@@ -15,11 +15,11 @@ sudo snap get wekan
 ```
 ## LDAP
 
-- Settings can be seen with command `wekan.help` and [this config file](https://raw.githubusercontent.com/wekan/wekan/devel/snap-src/bin/config).
+- Settings can be seen with command `wekan.help` and [this config file](https://raw.githubusercontent.com/wekan/wekan/master/snap-src/bin/config).
 - LDAP repo https://github.com/wekan/wekan-ldap
 - Bugs and Feature Requests LDAP repo https://github.com/wekan/wekan-ldap/issues
 
-Example from setting listed at [this config file](https://raw.githubusercontent.com/wekan/wekan/devel/snap-src/bin/config):
+Example from setting listed at [this config file](https://raw.githubusercontent.com/wekan/wekan/master/snap-src/bin/config):
 ```
 sudo snap set wekan ldap-enable='true'
 
