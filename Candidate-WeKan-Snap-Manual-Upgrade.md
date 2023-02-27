@@ -193,10 +193,6 @@ sudo snap stop wekan
 
 sudo snap start wekan.mongodb
 
-mongorestore --drop --port 27019
-```
-If there is errors about indexes, try without indexes:
-```
 mongorestore --drop --port 27019 --noIndexRestore
 ```
 #### 16. Add back settings
