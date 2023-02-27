@@ -1,3 +1,5 @@
+# NOTE: Using Beta, that has MongoDB 5, currently works Beta better than Candidate
+
 Required time: If your database size is 500 GB, maybe 4 to 8 hours, or more. So bring enough of pizza, party snacks, limonade etc.
 
 Warning: If you don't have enough disk space, you could get data loss.
