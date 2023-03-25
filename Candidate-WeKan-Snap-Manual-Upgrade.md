@@ -1,16 +1,16 @@
-# NOTE: Using Beta, that has MongoDB 5, currently works Beta better than Candidate
+# NOTE: Using Candidate, that has MongoDB 6, that is newest version
 
 Required time: If your database size is 500 GB, maybe 4 to 8 hours, or more. So bring enough of pizza, party snacks, limonade etc.
 
 Warning: If you don't have enough disk space, you could get data loss.
 
-Warning2: When starting WeKan Beta, it could temporarily save all attachments to `/var/snap/wekan/common/files/` or other directory below `common`. That's why xet7 is working on trying to create separate migration app that moves attachments to S3, and that WeKan could upload to S3. This upgrade experience could be improved later. It's just that there are some unknown unknows if there would be automatic upgrade, could it handle all upgrade and migration cases.
+Warning2: When starting WeKan Candidate, it could temporarily save all attachments to `/var/snap/wekan/common/files/` or other directory below `common`. That's why xet7 is working on trying to create separate migration app that moves attachments to S3, and that WeKan could upload to S3. This upgrade experience could be improved later. It's just that there are some unknown unknows if there would be automatic upgrade, could it handle all upgrade and migration cases.
 
-If you are have time to try tro update Snap from WeKan Stable to newest WeKan Beta, to see does update work or not.
+If you are have time to try tro update Snap from WeKan Stable to newest WeKan Candidate, to see does update work or not.
 
 If you have problems, add comment to issue https://github.com/wekan/wekan/issues/4780
 
-## From WeKan Stable to Beta
+## From WeKan Stable to Candidate
 
 ### Preparation
 
@@ -147,9 +147,9 @@ sudo mv /var/snap/wekan/common/* common/
 
 sudo rm -rf /var/snap/wekan/common/*
 ```
-#### 12. Change from Stable to Beta
+#### 12. Change from Stable to Candidate
 ```
-sudo snap refresh wekan --channel=latest/beta
+sudo snap refresh wekan --channel=latest/candidate
 ```
 #### 13. Exit ssh and connect again, to not use old mongodump version anymore
 ```
@@ -247,7 +247,7 @@ rm -rf common dump
 Also, keep [Daily Backups](https://github.com/wekan/wekan/wiki/Backup)
 
 
-## Oops it did not work. From WeKan Beta back to Stable
+## Oops it did not work. From WeKan Candidate back to Stable
 
 ```
 sudo snap stop wekan
@@ -269,7 +269,7 @@ sudo snap start wekan
 
 If you have problems, add comment to issue https://github.com/wekan/wekan/issues/4780
 
-## From WeKan Gantt GPL to WeKan Beta
+## From WeKan Gantt GPL to WeKan Candidate
 
 - This is discontinued, Gantt features will be later added to WeKan MIT version.
 - Gantt version files are instead at `/var/snap/wekan-gantt-gpl/`
