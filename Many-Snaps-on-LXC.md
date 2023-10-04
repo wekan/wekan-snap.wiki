@@ -1,3 +1,5 @@
+https://github.com/wekan/wekan-snap/wiki/Many-Snaps-on-LXC#lxd-init-cidr
+
 # NEW WAY: Parallel Snap Installs
 
 Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that server is Ubuntu.
