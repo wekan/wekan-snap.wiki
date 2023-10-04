@@ -1,34 +1,3 @@
-## LXD init CIDR
-
-IPv4 CIDR: 10.1.1.1/24
-
-```
-sudo apt install snapd
-
-sudo reboot
-
-sudo snap install lxd
-
-lxd init
-
-Would you like to use LXD clustering? (yes/no) [default=no]: 
-Do you want to configure a new storage pool? (yes/no) [default=yes]: 
-Name of the new storage pool [default=default]: 
-Name of the storage backend to use (dir, lvm, btrfs, ceph) [default=btrfs]: dir
-Would you like to connect to a MAAS server? (yes/no) [default=no]: 
-Would you like to create a new local network bridge? (yes/no) [default=yes]: 
-What should the new bridge be called? [default=lxdbr0]: 
-What IPv4 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: 10.1.1.1/24
-Would you like LXD to NAT IPv4 traffic on your bridge? [default=yes]: 
-What IPv6 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: none
-Would you like the LXD server to be available over the network? (yes/no) [default=no]: 
-Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: 
-Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]:
-```
-> The value you have specified is the “network address”, i.e “.0” is the network address of the subnet “10.1.1.0/24”. Instead you need to specify an IP in that network, such as “.1”, e.g. “10.1.1.1/24”
-
-https://discuss.linuxcontainers.org/t/failed-lxd-init-what-is-cidr/7181/2
-
 # NEW WAY: Parallel Snap Installs
 
 Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that server is Ubuntu.
@@ -357,6 +326,37 @@ files.company.com {
 ***
 
 # OLD WAY: Many Snaps on LXC
+
+## LXD init CIDR
+
+IPv4 CIDR: 10.1.1.1/24
+
+```
+sudo apt install snapd
+
+sudo reboot
+
+sudo snap install lxd
+
+lxd init
+
+Would you like to use LXD clustering? (yes/no) [default=no]: 
+Do you want to configure a new storage pool? (yes/no) [default=yes]: 
+Name of the new storage pool [default=default]: 
+Name of the storage backend to use (dir, lvm, btrfs, ceph) [default=btrfs]: dir
+Would you like to connect to a MAAS server? (yes/no) [default=no]: 
+Would you like to create a new local network bridge? (yes/no) [default=yes]: 
+What should the new bridge be called? [default=lxdbr0]: 
+What IPv4 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: 10.1.1.1/24
+Would you like LXD to NAT IPv4 traffic on your bridge? [default=yes]: 
+What IPv6 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: none
+Would you like the LXD server to be available over the network? (yes/no) [default=no]: 
+Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: 
+Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]:
+```
+> The value you have specified is the “network address”, i.e “.0” is the network address of the subnet “10.1.1.0/24”. Instead you need to specify an IP in that network, such as “.1”, e.g. “10.1.1.1/24”
+
+https://discuss.linuxcontainers.org/t/failed-lxd-init-what-is-cidr/7181/2
 
 ## 1) Main Snap on bare metal
 
