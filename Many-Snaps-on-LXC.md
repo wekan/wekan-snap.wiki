@@ -1,3 +1,16 @@
+## LXD init CIDR
+
+
+```
+lxd init
+
+IPv4 CIDR: 10.1.1.1/24
+
+```
+> The value you have specified is the “network address”, i.e “.0” is the network address of the subnet “10.1.1.0/24”. Instead you need to specify an IP in that network, such as “.1”, e.g. “10.1.1.1/24”
+
+https://discuss.linuxcontainers.org/t/failed-lxd-init-what-is-cidr/7181/2
+
 # NEW WAY: Parallel Snap Installs
 
 Note: This presumes that your laptop runs newest Ubuntu or Kubuntu, and that server is Ubuntu.
