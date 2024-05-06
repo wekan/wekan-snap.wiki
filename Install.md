@@ -67,11 +67,11 @@ systemctl restart snap.wekan.wekan
 
 ### 5) Install all Snap updates automatically between 02:00AM and 04:00AM
 
-#### NEW
+#### NEW:
 
 Use `refresh.timer`, see https://github.com/wekan/wekan/issues/5402
 
-#### OLD
+#### OLD:
 
 ```
 snap set core refresh.schedule=02:00-04:00
